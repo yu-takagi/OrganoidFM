@@ -1,0 +1,11 @@
+name: scratch_dinov2
+category: E
+source: facebookresearch/dinov2
+model_name: dinov2_vitb14
+architecture: vit_b14
+embed_dim: 768
+patch_size: 14
+image_size: 518
+pretrained: false
+weights_url: null
+note: "Same ViT-B/14 architecture as DINOv2, randomly initialized. Fair lower-bound baseline"

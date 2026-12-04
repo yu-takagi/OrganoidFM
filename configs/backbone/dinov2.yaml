@@ -1,0 +1,10 @@
+name: dinov2
+category: A
+source: facebookresearch/dinov2
+model_name: dinov2_vitb14
+architecture: vit_b14
+embed_dim: 768
+patch_size: 14
+image_size: 518
+pretrained: true
+weights_url: null

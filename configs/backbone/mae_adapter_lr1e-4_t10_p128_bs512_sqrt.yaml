@@ -1,0 +1,11 @@
+name: mae_adapter_lr1e-4_t10_p128_bs512_sqrt
+category: A
+source: custom
+model_name: vit_base_patch16_224.mae
+architecture: vit_b16
+embed_dim: 768
+patch_size: 16
+image_size: 224
+pretrained: true
+adapter_bottleneck: 2
+weights_url: pretrain/out/mae_adapter/backbones/mae_adapter_lr1e-4_t10_p128_bs512_sqrt.pth

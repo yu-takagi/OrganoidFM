@@ -1,0 +1,12 @@
+name: conch
+category: B
+source: MahmoodLab/CONCH
+model_name: conch_vit_base
+architecture: vit_b16
+embed_dim: 512
+patch_size: 16
+image_size: 224
+pretrained: true
+weights_url: null
+hf_repo: MahmoodLab/CONCH
+note: "ViT-B/16 — one of the few Category B models that allow an architecture-controlled comparison"

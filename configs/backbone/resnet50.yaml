@@ -1,0 +1,9 @@
+name: resnet50
+category: A
+source: timm
+model_name: resnet50.a1_in1k
+architecture: resnet50
+embed_dim: 2048
+patch_size: 32
+image_size: 224
+pretrained: true

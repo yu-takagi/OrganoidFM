@@ -1,0 +1,44 @@
+{
+  "dataset": "organoid_ds",
+  "task": "t2_inst_seg",
+  "group_key": "id",
+  "split_level": "file_name",
+  "seed": 0,
+  "source": "original_split_respected",
+  "original_splits": [
+    "test",
+    "train",
+    "val"
+  ],
+  "val_groups": [
+    "3"
+  ],
+  "splits": {
+    "train": [
+      "images/000001.png",
+      "images/000002.png",
+      "images/000004.png",
+      "images/000005.png",
+      "images/000006.png",
+      "images/000007.png",
+      "images/000008.png",
+      "images/000009.png",
+      "images/000010.png",
+      "images/000011.png"
+    ],
+    "val": [
+      "images/000003.png"
+    ],
+    "test": [
+      "images/000016.png",
+      "images/000017.png",
+      "images/000018.png",
+      "images/000019.png"
+    ]
+  },
+  "counts": {
+    "train_images": 10,
+    "val_images": 1,
+    "test_images": 4
+  }
+}

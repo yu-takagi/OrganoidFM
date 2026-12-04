@@ -1,0 +1,25 @@
+adapter_bottleneck: 2
+backbone: dinov3
+batch_size_per_gpu: 512
+constant_lr: true
+crop_scale:
+- 0.32
+- 1.0
+crop_size: 224
+data_root: ../data/pretrain_pool/organoid_pretrain
+epochs: 26
+equal_dataset_sampling: false
+fp16: true
+log_every: 50
+lr: 0.0002
+num_samples_per_epoch: 5000
+num_workers: 4
+output_dir: out/orgfm
+pretrained_weights: ../pretrained/dinov3_vitb16_pretrain_lvd1689m.pth
+proj_dim: 128
+run_name: d3_lr2e-4_t10_p128_bs512_sqrt
+save_every: 5
+sqrt_sampling: true
+temperature: 0.1
+warmup_epochs: 0
+weight_decay: 0.01

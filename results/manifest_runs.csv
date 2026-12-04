@@ -1,0 +1,647 @@
+config,backbone,task,dataset,seed,command
+DINOv2,dinov2,t1_detect,tellu,0,orgfm run t1-detect tellu --backbone dinov2 --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+DINOv2,dinov2,t1_detect,tellu,1,orgfm run t1-detect tellu --backbone dinov2 --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+DINOv2,dinov2,t1_detect,tellu,2,orgfm run t1-detect tellu --backbone dinov2 --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+OrgFM-d2,orgfm_d2_lr1e-4_t10_p128_bs128_sqrt_ep25,t1_detect,tellu,0,orgfm run t1-detect tellu --backbone orgfm_d2_lr1e-4_t10_p128_bs128_sqrt_ep25 --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+OrgFM-d2,orgfm_d2_lr1e-4_t10_p128_bs128_sqrt_ep25,t1_detect,tellu,1,orgfm run t1-detect tellu --backbone orgfm_d2_lr1e-4_t10_p128_bs128_sqrt_ep25 --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+OrgFM-d2,orgfm_d2_lr1e-4_t10_p128_bs128_sqrt_ep25,t1_detect,tellu,2,orgfm run t1-detect tellu --backbone orgfm_d2_lr1e-4_t10_p128_bs128_sqrt_ep25 --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+LoRA (D2),dinov2_lora_lr0.0005_s0,t1_detect,tellu,0,orgfm run t1-detect tellu --backbone dinov2_lora_lr0.0005_s0 --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+LoRA (D2),dinov2_lora_lr0.0005_s0,t1_detect,tellu,1,orgfm run t1-detect tellu --backbone dinov2_lora_lr0.0005_s0 --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+LoRA (D2),dinov2_lora_lr0.0005_s0,t1_detect,tellu,2,orgfm run t1-detect tellu --backbone dinov2_lora_lr0.0005_s0 --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+Full-FT (D2),dinov2_fullft_lr1e-05_s0,t1_detect,tellu,0,orgfm run t1-detect tellu --backbone dinov2_fullft_lr1e-05_s0 --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+Full-FT (D2),dinov2_fullft_lr1e-05_s0,t1_detect,tellu,1,orgfm run t1-detect tellu --backbone dinov2_fullft_lr1e-05_s0 --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+Full-FT (D2),dinov2_fullft_lr1e-05_s0,t1_detect,tellu,2,orgfm run t1-detect tellu --backbone dinov2_fullft_lr1e-05_s0 --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+DINOv3,dinov3,t1_detect,tellu,0,orgfm run t1-detect tellu --backbone dinov3 --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+DINOv3,dinov3,t1_detect,tellu,1,orgfm run t1-detect tellu --backbone dinov3 --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+DINOv3,dinov3,t1_detect,tellu,2,orgfm run t1-detect tellu --backbone dinov3 --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+OrgFM-d3,orgfm_d3_lr2e-4_t10_p128_bs512_sqrt_ep25,t1_detect,tellu,0,orgfm run t1-detect tellu --backbone orgfm_d3_lr2e-4_t10_p128_bs512_sqrt_ep25 --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+OrgFM-d3,orgfm_d3_lr2e-4_t10_p128_bs512_sqrt_ep25,t1_detect,tellu,1,orgfm run t1-detect tellu --backbone orgfm_d3_lr2e-4_t10_p128_bs512_sqrt_ep25 --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+OrgFM-d3,orgfm_d3_lr2e-4_t10_p128_bs512_sqrt_ep25,t1_detect,tellu,2,orgfm run t1-detect tellu --backbone orgfm_d3_lr2e-4_t10_p128_bs512_sqrt_ep25 --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+MAE,mae,t1_detect,tellu,0,orgfm run t1-detect tellu --backbone mae --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+MAE,mae,t1_detect,tellu,1,orgfm run t1-detect tellu --backbone mae --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+MAE,mae,t1_detect,tellu,2,orgfm run t1-detect tellu --backbone mae --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+MAE+adapter,mae_adapter_lr1e-4_t10_p128_bs512_sqrt,t1_detect,tellu,0,orgfm run t1-detect tellu --backbone mae_adapter_lr1e-4_t10_p128_bs512_sqrt --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+MAE+adapter,mae_adapter_lr1e-4_t10_p128_bs512_sqrt,t1_detect,tellu,1,orgfm run t1-detect tellu --backbone mae_adapter_lr1e-4_t10_p128_bs512_sqrt --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+MAE+adapter,mae_adapter_lr1e-4_t10_p128_bs512_sqrt,t1_detect,tellu,2,orgfm run t1-detect tellu --backbone mae_adapter_lr1e-4_t10_p128_bs512_sqrt --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+CLIP,clip,t1_detect,tellu,0,orgfm run t1-detect tellu --backbone clip --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+CLIP,clip,t1_detect,tellu,1,orgfm run t1-detect tellu --backbone clip --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+CLIP,clip,t1_detect,tellu,2,orgfm run t1-detect tellu --backbone clip --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+CLIP+adapter,clip_adapter_lr2e-4_t05_p128_bs128_sqrt,t1_detect,tellu,0,orgfm run t1-detect tellu --backbone clip_adapter_lr2e-4_t05_p128_bs128_sqrt --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+CLIP+adapter,clip_adapter_lr2e-4_t05_p128_bs128_sqrt,t1_detect,tellu,1,orgfm run t1-detect tellu --backbone clip_adapter_lr2e-4_t05_p128_bs128_sqrt --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+CLIP+adapter,clip_adapter_lr2e-4_t05_p128_bs128_sqrt,t1_detect,tellu,2,orgfm run t1-detect tellu --backbone clip_adapter_lr2e-4_t05_p128_bs128_sqrt --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+CellPose-SAM,cellpose,t1_detect,tellu,0,orgfm run t1-detect tellu --backbone cellpose --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+CellPose-SAM,cellpose,t1_detect,tellu,1,orgfm run t1-detect tellu --backbone cellpose --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+CellPose-SAM,cellpose,t1_detect,tellu,2,orgfm run t1-detect tellu --backbone cellpose --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+CellPose+adapter,cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt,t1_detect,tellu,0,orgfm run t1-detect tellu --backbone cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+CellPose+adapter,cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt,t1_detect,tellu,1,orgfm run t1-detect tellu --backbone cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+CellPose+adapter,cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt,t1_detect,tellu,2,orgfm run t1-detect tellu --backbone cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+CONCH,conch,t1_detect,tellu,0,orgfm run t1-detect tellu --backbone conch --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+CONCH,conch,t1_detect,tellu,1,orgfm run t1-detect tellu --backbone conch --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+CONCH,conch,t1_detect,tellu,2,orgfm run t1-detect tellu --backbone conch --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+Virchow2,virchow,t1_detect,tellu,0,orgfm run t1-detect tellu --backbone virchow --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+Virchow2,virchow,t1_detect,tellu,1,orgfm run t1-detect tellu --backbone virchow --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+Virchow2,virchow,t1_detect,tellu,2,orgfm run t1-detect tellu --backbone virchow --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+BiomedCLIP,biomedclip,t1_detect,tellu,0,orgfm run t1-detect tellu --backbone biomedclip --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+BiomedCLIP,biomedclip,t1_detect,tellu,1,orgfm run t1-detect tellu --backbone biomedclip --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+BiomedCLIP,biomedclip,t1_detect,tellu,2,orgfm run t1-detect tellu --backbone biomedclip --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+ResNet-50,resnet50,t1_detect,tellu,0,orgfm run t1-detect tellu --backbone resnet50 --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+ResNet-50,resnet50,t1_detect,tellu,1,orgfm run t1-detect tellu --backbone resnet50 --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+ResNet-50,resnet50,t1_detect,tellu,2,orgfm run t1-detect tellu --backbone resnet50 --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+ConvNeXt V2,convnextv2_base,t1_detect,tellu,0,orgfm run t1-detect tellu --backbone convnextv2_base --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+ConvNeXt V2,convnextv2_base,t1_detect,tellu,1,orgfm run t1-detect tellu --backbone convnextv2_base --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+ConvNeXt V2,convnextv2_base,t1_detect,tellu,2,orgfm run t1-detect tellu --backbone convnextv2_base --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+scratch-DINOv2,scratch_dinov2,t1_detect,tellu,0,orgfm run t1-detect tellu --backbone scratch_dinov2 --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+scratch-DINOv2,scratch_dinov2,t1_detect,tellu,1,orgfm run t1-detect tellu --backbone scratch_dinov2 --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+scratch-DINOv2,scratch_dinov2,t1_detect,tellu,2,orgfm run t1-detect tellu --backbone scratch_dinov2 --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+scratch-DINOv3,scratch_dinov3,t1_detect,tellu,0,orgfm run t1-detect tellu --backbone scratch_dinov3 --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+scratch-DINOv3,scratch_dinov3,t1_detect,tellu,1,orgfm run t1-detect tellu --backbone scratch_dinov3 --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+scratch-DINOv3,scratch_dinov3,t1_detect,tellu,2,orgfm run t1-detect tellu --backbone scratch_dinov3 --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+DINOv2,dinov2,t1_detect,orgaquant,0,orgfm run t1-detect orgaquant --backbone dinov2 --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+DINOv2,dinov2,t1_detect,orgaquant,1,orgfm run t1-detect orgaquant --backbone dinov2 --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+DINOv2,dinov2,t1_detect,orgaquant,2,orgfm run t1-detect orgaquant --backbone dinov2 --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+OrgFM-d2,orgfm_d2_lr1e-4_t10_p128_bs128_sqrt_ep25,t1_detect,orgaquant,0,orgfm run t1-detect orgaquant --backbone orgfm_d2_lr1e-4_t10_p128_bs128_sqrt_ep25 --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+OrgFM-d2,orgfm_d2_lr1e-4_t10_p128_bs128_sqrt_ep25,t1_detect,orgaquant,1,orgfm run t1-detect orgaquant --backbone orgfm_d2_lr1e-4_t10_p128_bs128_sqrt_ep25 --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+OrgFM-d2,orgfm_d2_lr1e-4_t10_p128_bs128_sqrt_ep25,t1_detect,orgaquant,2,orgfm run t1-detect orgaquant --backbone orgfm_d2_lr1e-4_t10_p128_bs128_sqrt_ep25 --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+LoRA (D2),dinov2_lora_lr0.0005_s0,t1_detect,orgaquant,0,orgfm run t1-detect orgaquant --backbone dinov2_lora_lr0.0005_s0 --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+LoRA (D2),dinov2_lora_lr0.0005_s0,t1_detect,orgaquant,1,orgfm run t1-detect orgaquant --backbone dinov2_lora_lr0.0005_s0 --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+LoRA (D2),dinov2_lora_lr0.0005_s0,t1_detect,orgaquant,2,orgfm run t1-detect orgaquant --backbone dinov2_lora_lr0.0005_s0 --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+Full-FT (D2),dinov2_fullft_lr1e-05_s0,t1_detect,orgaquant,0,orgfm run t1-detect orgaquant --backbone dinov2_fullft_lr1e-05_s0 --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+Full-FT (D2),dinov2_fullft_lr1e-05_s0,t1_detect,orgaquant,1,orgfm run t1-detect orgaquant --backbone dinov2_fullft_lr1e-05_s0 --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+Full-FT (D2),dinov2_fullft_lr1e-05_s0,t1_detect,orgaquant,2,orgfm run t1-detect orgaquant --backbone dinov2_fullft_lr1e-05_s0 --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+DINOv3,dinov3,t1_detect,orgaquant,0,orgfm run t1-detect orgaquant --backbone dinov3 --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+DINOv3,dinov3,t1_detect,orgaquant,1,orgfm run t1-detect orgaquant --backbone dinov3 --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+DINOv3,dinov3,t1_detect,orgaquant,2,orgfm run t1-detect orgaquant --backbone dinov3 --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+OrgFM-d3,orgfm_d3_lr2e-4_t10_p128_bs512_sqrt_ep25,t1_detect,orgaquant,0,orgfm run t1-detect orgaquant --backbone orgfm_d3_lr2e-4_t10_p128_bs512_sqrt_ep25 --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+OrgFM-d3,orgfm_d3_lr2e-4_t10_p128_bs512_sqrt_ep25,t1_detect,orgaquant,1,orgfm run t1-detect orgaquant --backbone orgfm_d3_lr2e-4_t10_p128_bs512_sqrt_ep25 --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+OrgFM-d3,orgfm_d3_lr2e-4_t10_p128_bs512_sqrt_ep25,t1_detect,orgaquant,2,orgfm run t1-detect orgaquant --backbone orgfm_d3_lr2e-4_t10_p128_bs512_sqrt_ep25 --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+MAE,mae,t1_detect,orgaquant,0,orgfm run t1-detect orgaquant --backbone mae --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+MAE,mae,t1_detect,orgaquant,1,orgfm run t1-detect orgaquant --backbone mae --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+MAE,mae,t1_detect,orgaquant,2,orgfm run t1-detect orgaquant --backbone mae --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+MAE+adapter,mae_adapter_lr1e-4_t10_p128_bs512_sqrt,t1_detect,orgaquant,0,orgfm run t1-detect orgaquant --backbone mae_adapter_lr1e-4_t10_p128_bs512_sqrt --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+MAE+adapter,mae_adapter_lr1e-4_t10_p128_bs512_sqrt,t1_detect,orgaquant,1,orgfm run t1-detect orgaquant --backbone mae_adapter_lr1e-4_t10_p128_bs512_sqrt --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+MAE+adapter,mae_adapter_lr1e-4_t10_p128_bs512_sqrt,t1_detect,orgaquant,2,orgfm run t1-detect orgaquant --backbone mae_adapter_lr1e-4_t10_p128_bs512_sqrt --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+CLIP,clip,t1_detect,orgaquant,0,orgfm run t1-detect orgaquant --backbone clip --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+CLIP,clip,t1_detect,orgaquant,1,orgfm run t1-detect orgaquant --backbone clip --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+CLIP,clip,t1_detect,orgaquant,2,orgfm run t1-detect orgaquant --backbone clip --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+CLIP+adapter,clip_adapter_lr2e-4_t05_p128_bs128_sqrt,t1_detect,orgaquant,0,orgfm run t1-detect orgaquant --backbone clip_adapter_lr2e-4_t05_p128_bs128_sqrt --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+CLIP+adapter,clip_adapter_lr2e-4_t05_p128_bs128_sqrt,t1_detect,orgaquant,1,orgfm run t1-detect orgaquant --backbone clip_adapter_lr2e-4_t05_p128_bs128_sqrt --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+CLIP+adapter,clip_adapter_lr2e-4_t05_p128_bs128_sqrt,t1_detect,orgaquant,2,orgfm run t1-detect orgaquant --backbone clip_adapter_lr2e-4_t05_p128_bs128_sqrt --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+CellPose-SAM,cellpose,t1_detect,orgaquant,0,orgfm run t1-detect orgaquant --backbone cellpose --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+CellPose-SAM,cellpose,t1_detect,orgaquant,1,orgfm run t1-detect orgaquant --backbone cellpose --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+CellPose-SAM,cellpose,t1_detect,orgaquant,2,orgfm run t1-detect orgaquant --backbone cellpose --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+CellPose+adapter,cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt,t1_detect,orgaquant,0,orgfm run t1-detect orgaquant --backbone cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+CellPose+adapter,cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt,t1_detect,orgaquant,1,orgfm run t1-detect orgaquant --backbone cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+CellPose+adapter,cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt,t1_detect,orgaquant,2,orgfm run t1-detect orgaquant --backbone cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+CONCH,conch,t1_detect,orgaquant,0,orgfm run t1-detect orgaquant --backbone conch --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+CONCH,conch,t1_detect,orgaquant,1,orgfm run t1-detect orgaquant --backbone conch --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+CONCH,conch,t1_detect,orgaquant,2,orgfm run t1-detect orgaquant --backbone conch --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+Virchow2,virchow,t1_detect,orgaquant,0,orgfm run t1-detect orgaquant --backbone virchow --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+Virchow2,virchow,t1_detect,orgaquant,1,orgfm run t1-detect orgaquant --backbone virchow --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+Virchow2,virchow,t1_detect,orgaquant,2,orgfm run t1-detect orgaquant --backbone virchow --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+BiomedCLIP,biomedclip,t1_detect,orgaquant,0,orgfm run t1-detect orgaquant --backbone biomedclip --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+BiomedCLIP,biomedclip,t1_detect,orgaquant,1,orgfm run t1-detect orgaquant --backbone biomedclip --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+BiomedCLIP,biomedclip,t1_detect,orgaquant,2,orgfm run t1-detect orgaquant --backbone biomedclip --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+ResNet-50,resnet50,t1_detect,orgaquant,0,orgfm run t1-detect orgaquant --backbone resnet50 --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+ResNet-50,resnet50,t1_detect,orgaquant,1,orgfm run t1-detect orgaquant --backbone resnet50 --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+ResNet-50,resnet50,t1_detect,orgaquant,2,orgfm run t1-detect orgaquant --backbone resnet50 --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+ConvNeXt V2,convnextv2_base,t1_detect,orgaquant,0,orgfm run t1-detect orgaquant --backbone convnextv2_base --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+ConvNeXt V2,convnextv2_base,t1_detect,orgaquant,1,orgfm run t1-detect orgaquant --backbone convnextv2_base --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+ConvNeXt V2,convnextv2_base,t1_detect,orgaquant,2,orgfm run t1-detect orgaquant --backbone convnextv2_base --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+scratch-DINOv2,scratch_dinov2,t1_detect,orgaquant,0,orgfm run t1-detect orgaquant --backbone scratch_dinov2 --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+scratch-DINOv2,scratch_dinov2,t1_detect,orgaquant,1,orgfm run t1-detect orgaquant --backbone scratch_dinov2 --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+scratch-DINOv2,scratch_dinov2,t1_detect,orgaquant,2,orgfm run t1-detect orgaquant --backbone scratch_dinov2 --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+scratch-DINOv3,scratch_dinov3,t1_detect,orgaquant,0,orgfm run t1-detect orgaquant --backbone scratch_dinov3 --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+scratch-DINOv3,scratch_dinov3,t1_detect,orgaquant,1,orgfm run t1-detect orgaquant --backbone scratch_dinov3 --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+scratch-DINOv3,scratch_dinov3,t1_detect,orgaquant,2,orgfm run t1-detect orgaquant --backbone scratch_dinov3 --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+DINOv2,dinov2,t1_detect,multiorg_tiled,0,orgfm run t1-detect multiorg_tiled --backbone dinov2 --epochs 100 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+DINOv2,dinov2,t1_detect,multiorg_tiled,1,orgfm run t1-detect multiorg_tiled --backbone dinov2 --epochs 100 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+DINOv2,dinov2,t1_detect,multiorg_tiled,2,orgfm run t1-detect multiorg_tiled --backbone dinov2 --epochs 100 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+OrgFM-d2,orgfm_d2_lr1e-4_t10_p128_bs128_sqrt_ep25,t1_detect,multiorg_tiled,0,orgfm run t1-detect multiorg_tiled --backbone orgfm_d2_lr1e-4_t10_p128_bs128_sqrt_ep25 --epochs 100 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+OrgFM-d2,orgfm_d2_lr1e-4_t10_p128_bs128_sqrt_ep25,t1_detect,multiorg_tiled,1,orgfm run t1-detect multiorg_tiled --backbone orgfm_d2_lr1e-4_t10_p128_bs128_sqrt_ep25 --epochs 100 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+OrgFM-d2,orgfm_d2_lr1e-4_t10_p128_bs128_sqrt_ep25,t1_detect,multiorg_tiled,2,orgfm run t1-detect multiorg_tiled --backbone orgfm_d2_lr1e-4_t10_p128_bs128_sqrt_ep25 --epochs 100 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+LoRA (D2),dinov2_lora_lr0.0005_s0,t1_detect,multiorg_tiled,0,orgfm run t1-detect multiorg_tiled --backbone dinov2_lora_lr0.0005_s0 --epochs 100 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+LoRA (D2),dinov2_lora_lr0.0005_s0,t1_detect,multiorg_tiled,1,orgfm run t1-detect multiorg_tiled --backbone dinov2_lora_lr0.0005_s0 --epochs 100 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+LoRA (D2),dinov2_lora_lr0.0005_s0,t1_detect,multiorg_tiled,2,orgfm run t1-detect multiorg_tiled --backbone dinov2_lora_lr0.0005_s0 --epochs 100 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+Full-FT (D2),dinov2_fullft_lr1e-05_s0,t1_detect,multiorg_tiled,0,orgfm run t1-detect multiorg_tiled --backbone dinov2_fullft_lr1e-05_s0 --epochs 100 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+Full-FT (D2),dinov2_fullft_lr1e-05_s0,t1_detect,multiorg_tiled,1,orgfm run t1-detect multiorg_tiled --backbone dinov2_fullft_lr1e-05_s0 --epochs 100 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+Full-FT (D2),dinov2_fullft_lr1e-05_s0,t1_detect,multiorg_tiled,2,orgfm run t1-detect multiorg_tiled --backbone dinov2_fullft_lr1e-05_s0 --epochs 100 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+DINOv3,dinov3,t1_detect,multiorg_tiled,0,orgfm run t1-detect multiorg_tiled --backbone dinov3 --epochs 100 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+DINOv3,dinov3,t1_detect,multiorg_tiled,1,orgfm run t1-detect multiorg_tiled --backbone dinov3 --epochs 100 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+DINOv3,dinov3,t1_detect,multiorg_tiled,2,orgfm run t1-detect multiorg_tiled --backbone dinov3 --epochs 100 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+OrgFM-d3,orgfm_d3_lr2e-4_t10_p128_bs512_sqrt_ep25,t1_detect,multiorg_tiled,0,orgfm run t1-detect multiorg_tiled --backbone orgfm_d3_lr2e-4_t10_p128_bs512_sqrt_ep25 --epochs 100 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+OrgFM-d3,orgfm_d3_lr2e-4_t10_p128_bs512_sqrt_ep25,t1_detect,multiorg_tiled,1,orgfm run t1-detect multiorg_tiled --backbone orgfm_d3_lr2e-4_t10_p128_bs512_sqrt_ep25 --epochs 100 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+OrgFM-d3,orgfm_d3_lr2e-4_t10_p128_bs512_sqrt_ep25,t1_detect,multiorg_tiled,2,orgfm run t1-detect multiorg_tiled --backbone orgfm_d3_lr2e-4_t10_p128_bs512_sqrt_ep25 --epochs 100 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+MAE,mae,t1_detect,multiorg_tiled,0,orgfm run t1-detect multiorg_tiled --backbone mae --epochs 100 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+MAE,mae,t1_detect,multiorg_tiled,1,orgfm run t1-detect multiorg_tiled --backbone mae --epochs 100 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+MAE,mae,t1_detect,multiorg_tiled,2,orgfm run t1-detect multiorg_tiled --backbone mae --epochs 100 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+MAE+adapter,mae_adapter_lr1e-4_t10_p128_bs512_sqrt,t1_detect,multiorg_tiled,0,orgfm run t1-detect multiorg_tiled --backbone mae_adapter_lr1e-4_t10_p128_bs512_sqrt --epochs 100 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+MAE+adapter,mae_adapter_lr1e-4_t10_p128_bs512_sqrt,t1_detect,multiorg_tiled,1,orgfm run t1-detect multiorg_tiled --backbone mae_adapter_lr1e-4_t10_p128_bs512_sqrt --epochs 100 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+MAE+adapter,mae_adapter_lr1e-4_t10_p128_bs512_sqrt,t1_detect,multiorg_tiled,2,orgfm run t1-detect multiorg_tiled --backbone mae_adapter_lr1e-4_t10_p128_bs512_sqrt --epochs 100 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+CLIP,clip,t1_detect,multiorg_tiled,0,orgfm run t1-detect multiorg_tiled --backbone clip --epochs 100 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+CLIP,clip,t1_detect,multiorg_tiled,1,orgfm run t1-detect multiorg_tiled --backbone clip --epochs 100 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+CLIP,clip,t1_detect,multiorg_tiled,2,orgfm run t1-detect multiorg_tiled --backbone clip --epochs 100 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+CLIP+adapter,clip_adapter_lr2e-4_t05_p128_bs128_sqrt,t1_detect,multiorg_tiled,0,orgfm run t1-detect multiorg_tiled --backbone clip_adapter_lr2e-4_t05_p128_bs128_sqrt --epochs 100 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+CLIP+adapter,clip_adapter_lr2e-4_t05_p128_bs128_sqrt,t1_detect,multiorg_tiled,1,orgfm run t1-detect multiorg_tiled --backbone clip_adapter_lr2e-4_t05_p128_bs128_sqrt --epochs 100 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+CLIP+adapter,clip_adapter_lr2e-4_t05_p128_bs128_sqrt,t1_detect,multiorg_tiled,2,orgfm run t1-detect multiorg_tiled --backbone clip_adapter_lr2e-4_t05_p128_bs128_sqrt --epochs 100 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+CellPose-SAM,cellpose,t1_detect,multiorg_tiled,0,orgfm run t1-detect multiorg_tiled --backbone cellpose --epochs 100 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+CellPose-SAM,cellpose,t1_detect,multiorg_tiled,1,orgfm run t1-detect multiorg_tiled --backbone cellpose --epochs 100 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+CellPose-SAM,cellpose,t1_detect,multiorg_tiled,2,orgfm run t1-detect multiorg_tiled --backbone cellpose --epochs 100 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+CellPose+adapter,cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt,t1_detect,multiorg_tiled,0,orgfm run t1-detect multiorg_tiled --backbone cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt --epochs 100 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+CellPose+adapter,cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt,t1_detect,multiorg_tiled,1,orgfm run t1-detect multiorg_tiled --backbone cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt --epochs 100 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+CellPose+adapter,cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt,t1_detect,multiorg_tiled,2,orgfm run t1-detect multiorg_tiled --backbone cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt --epochs 100 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+CONCH,conch,t1_detect,multiorg_tiled,0,orgfm run t1-detect multiorg_tiled --backbone conch --epochs 100 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+CONCH,conch,t1_detect,multiorg_tiled,1,orgfm run t1-detect multiorg_tiled --backbone conch --epochs 100 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+CONCH,conch,t1_detect,multiorg_tiled,2,orgfm run t1-detect multiorg_tiled --backbone conch --epochs 100 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+Virchow2,virchow,t1_detect,multiorg_tiled,0,orgfm run t1-detect multiorg_tiled --backbone virchow --epochs 100 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+Virchow2,virchow,t1_detect,multiorg_tiled,1,orgfm run t1-detect multiorg_tiled --backbone virchow --epochs 100 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+Virchow2,virchow,t1_detect,multiorg_tiled,2,orgfm run t1-detect multiorg_tiled --backbone virchow --epochs 100 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+BiomedCLIP,biomedclip,t1_detect,multiorg_tiled,0,orgfm run t1-detect multiorg_tiled --backbone biomedclip --epochs 100 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+BiomedCLIP,biomedclip,t1_detect,multiorg_tiled,1,orgfm run t1-detect multiorg_tiled --backbone biomedclip --epochs 100 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+BiomedCLIP,biomedclip,t1_detect,multiorg_tiled,2,orgfm run t1-detect multiorg_tiled --backbone biomedclip --epochs 100 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+ResNet-50,resnet50,t1_detect,multiorg_tiled,0,orgfm run t1-detect multiorg_tiled --backbone resnet50 --epochs 100 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+ResNet-50,resnet50,t1_detect,multiorg_tiled,1,orgfm run t1-detect multiorg_tiled --backbone resnet50 --epochs 100 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+ResNet-50,resnet50,t1_detect,multiorg_tiled,2,orgfm run t1-detect multiorg_tiled --backbone resnet50 --epochs 100 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+ConvNeXt V2,convnextv2_base,t1_detect,multiorg_tiled,0,orgfm run t1-detect multiorg_tiled --backbone convnextv2_base --epochs 100 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+ConvNeXt V2,convnextv2_base,t1_detect,multiorg_tiled,1,orgfm run t1-detect multiorg_tiled --backbone convnextv2_base --epochs 100 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+ConvNeXt V2,convnextv2_base,t1_detect,multiorg_tiled,2,orgfm run t1-detect multiorg_tiled --backbone convnextv2_base --epochs 100 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+scratch-DINOv2,scratch_dinov2,t1_detect,multiorg_tiled,0,orgfm run t1-detect multiorg_tiled --backbone scratch_dinov2 --epochs 100 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+scratch-DINOv2,scratch_dinov2,t1_detect,multiorg_tiled,1,orgfm run t1-detect multiorg_tiled --backbone scratch_dinov2 --epochs 100 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+scratch-DINOv2,scratch_dinov2,t1_detect,multiorg_tiled,2,orgfm run t1-detect multiorg_tiled --backbone scratch_dinov2 --epochs 100 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+scratch-DINOv3,scratch_dinov3,t1_detect,multiorg_tiled,0,orgfm run t1-detect multiorg_tiled --backbone scratch_dinov3 --epochs 100 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+scratch-DINOv3,scratch_dinov3,t1_detect,multiorg_tiled,1,orgfm run t1-detect multiorg_tiled --backbone scratch_dinov3 --epochs 100 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+scratch-DINOv3,scratch_dinov3,t1_detect,multiorg_tiled,2,orgfm run t1-detect multiorg_tiled --backbone scratch_dinov3 --epochs 100 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+DINOv2,dinov2,t2_inst_seg,orgasegment,0,orgfm run t2-inst-seg orgasegment --backbone dinov2 --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+DINOv2,dinov2,t2_inst_seg,orgasegment,1,orgfm run t2-inst-seg orgasegment --backbone dinov2 --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+DINOv2,dinov2,t2_inst_seg,orgasegment,2,orgfm run t2-inst-seg orgasegment --backbone dinov2 --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+OrgFM-d2,orgfm_d2_lr1e-4_t10_p128_bs128_sqrt_ep25,t2_inst_seg,orgasegment,0,orgfm run t2-inst-seg orgasegment --backbone orgfm_d2_lr1e-4_t10_p128_bs128_sqrt_ep25 --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+OrgFM-d2,orgfm_d2_lr1e-4_t10_p128_bs128_sqrt_ep25,t2_inst_seg,orgasegment,1,orgfm run t2-inst-seg orgasegment --backbone orgfm_d2_lr1e-4_t10_p128_bs128_sqrt_ep25 --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+OrgFM-d2,orgfm_d2_lr1e-4_t10_p128_bs128_sqrt_ep25,t2_inst_seg,orgasegment,2,orgfm run t2-inst-seg orgasegment --backbone orgfm_d2_lr1e-4_t10_p128_bs128_sqrt_ep25 --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+LoRA (D2),dinov2_lora_lr0.0005_s0,t2_inst_seg,orgasegment,0,orgfm run t2-inst-seg orgasegment --backbone dinov2_lora_lr0.0005_s0 --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+LoRA (D2),dinov2_lora_lr0.0005_s0,t2_inst_seg,orgasegment,1,orgfm run t2-inst-seg orgasegment --backbone dinov2_lora_lr0.0005_s0 --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+LoRA (D2),dinov2_lora_lr0.0005_s0,t2_inst_seg,orgasegment,2,orgfm run t2-inst-seg orgasegment --backbone dinov2_lora_lr0.0005_s0 --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+Full-FT (D2),dinov2_fullft_lr1e-05_s0,t2_inst_seg,orgasegment,0,orgfm run t2-inst-seg orgasegment --backbone dinov2_fullft_lr1e-05_s0 --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+Full-FT (D2),dinov2_fullft_lr1e-05_s0,t2_inst_seg,orgasegment,1,orgfm run t2-inst-seg orgasegment --backbone dinov2_fullft_lr1e-05_s0 --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+Full-FT (D2),dinov2_fullft_lr1e-05_s0,t2_inst_seg,orgasegment,2,orgfm run t2-inst-seg orgasegment --backbone dinov2_fullft_lr1e-05_s0 --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+DINOv3,dinov3,t2_inst_seg,orgasegment,0,orgfm run t2-inst-seg orgasegment --backbone dinov3 --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+DINOv3,dinov3,t2_inst_seg,orgasegment,1,orgfm run t2-inst-seg orgasegment --backbone dinov3 --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+DINOv3,dinov3,t2_inst_seg,orgasegment,2,orgfm run t2-inst-seg orgasegment --backbone dinov3 --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+OrgFM-d3,orgfm_d3_lr2e-4_t10_p128_bs512_sqrt_ep25,t2_inst_seg,orgasegment,0,orgfm run t2-inst-seg orgasegment --backbone orgfm_d3_lr2e-4_t10_p128_bs512_sqrt_ep25 --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+OrgFM-d3,orgfm_d3_lr2e-4_t10_p128_bs512_sqrt_ep25,t2_inst_seg,orgasegment,1,orgfm run t2-inst-seg orgasegment --backbone orgfm_d3_lr2e-4_t10_p128_bs512_sqrt_ep25 --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+OrgFM-d3,orgfm_d3_lr2e-4_t10_p128_bs512_sqrt_ep25,t2_inst_seg,orgasegment,2,orgfm run t2-inst-seg orgasegment --backbone orgfm_d3_lr2e-4_t10_p128_bs512_sqrt_ep25 --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+MAE,mae,t2_inst_seg,orgasegment,0,orgfm run t2-inst-seg orgasegment --backbone mae --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+MAE,mae,t2_inst_seg,orgasegment,1,orgfm run t2-inst-seg orgasegment --backbone mae --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+MAE,mae,t2_inst_seg,orgasegment,2,orgfm run t2-inst-seg orgasegment --backbone mae --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+MAE+adapter,mae_adapter_lr1e-4_t10_p128_bs512_sqrt,t2_inst_seg,orgasegment,0,orgfm run t2-inst-seg orgasegment --backbone mae_adapter_lr1e-4_t10_p128_bs512_sqrt --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+MAE+adapter,mae_adapter_lr1e-4_t10_p128_bs512_sqrt,t2_inst_seg,orgasegment,1,orgfm run t2-inst-seg orgasegment --backbone mae_adapter_lr1e-4_t10_p128_bs512_sqrt --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+MAE+adapter,mae_adapter_lr1e-4_t10_p128_bs512_sqrt,t2_inst_seg,orgasegment,2,orgfm run t2-inst-seg orgasegment --backbone mae_adapter_lr1e-4_t10_p128_bs512_sqrt --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+CLIP,clip,t2_inst_seg,orgasegment,0,orgfm run t2-inst-seg orgasegment --backbone clip --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+CLIP,clip,t2_inst_seg,orgasegment,1,orgfm run t2-inst-seg orgasegment --backbone clip --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+CLIP,clip,t2_inst_seg,orgasegment,2,orgfm run t2-inst-seg orgasegment --backbone clip --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+CLIP+adapter,clip_adapter_lr2e-4_t05_p128_bs128_sqrt,t2_inst_seg,orgasegment,0,orgfm run t2-inst-seg orgasegment --backbone clip_adapter_lr2e-4_t05_p128_bs128_sqrt --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+CLIP+adapter,clip_adapter_lr2e-4_t05_p128_bs128_sqrt,t2_inst_seg,orgasegment,1,orgfm run t2-inst-seg orgasegment --backbone clip_adapter_lr2e-4_t05_p128_bs128_sqrt --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+CLIP+adapter,clip_adapter_lr2e-4_t05_p128_bs128_sqrt,t2_inst_seg,orgasegment,2,orgfm run t2-inst-seg orgasegment --backbone clip_adapter_lr2e-4_t05_p128_bs128_sqrt --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+CellPose-SAM,cellpose,t2_inst_seg,orgasegment,0,orgfm run t2-inst-seg orgasegment --backbone cellpose --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+CellPose-SAM,cellpose,t2_inst_seg,orgasegment,1,orgfm run t2-inst-seg orgasegment --backbone cellpose --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+CellPose-SAM,cellpose,t2_inst_seg,orgasegment,2,orgfm run t2-inst-seg orgasegment --backbone cellpose --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+CellPose+adapter,cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt,t2_inst_seg,orgasegment,0,orgfm run t2-inst-seg orgasegment --backbone cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+CellPose+adapter,cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt,t2_inst_seg,orgasegment,1,orgfm run t2-inst-seg orgasegment --backbone cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+CellPose+adapter,cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt,t2_inst_seg,orgasegment,2,orgfm run t2-inst-seg orgasegment --backbone cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+CONCH,conch,t2_inst_seg,orgasegment,0,orgfm run t2-inst-seg orgasegment --backbone conch --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+CONCH,conch,t2_inst_seg,orgasegment,1,orgfm run t2-inst-seg orgasegment --backbone conch --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+CONCH,conch,t2_inst_seg,orgasegment,2,orgfm run t2-inst-seg orgasegment --backbone conch --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+Virchow2,virchow,t2_inst_seg,orgasegment,0,orgfm run t2-inst-seg orgasegment --backbone virchow --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+Virchow2,virchow,t2_inst_seg,orgasegment,1,orgfm run t2-inst-seg orgasegment --backbone virchow --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+Virchow2,virchow,t2_inst_seg,orgasegment,2,orgfm run t2-inst-seg orgasegment --backbone virchow --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+BiomedCLIP,biomedclip,t2_inst_seg,orgasegment,0,orgfm run t2-inst-seg orgasegment --backbone biomedclip --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+BiomedCLIP,biomedclip,t2_inst_seg,orgasegment,1,orgfm run t2-inst-seg orgasegment --backbone biomedclip --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+BiomedCLIP,biomedclip,t2_inst_seg,orgasegment,2,orgfm run t2-inst-seg orgasegment --backbone biomedclip --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+ResNet-50,resnet50,t2_inst_seg,orgasegment,0,orgfm run t2-inst-seg orgasegment --backbone resnet50 --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+ResNet-50,resnet50,t2_inst_seg,orgasegment,1,orgfm run t2-inst-seg orgasegment --backbone resnet50 --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+ResNet-50,resnet50,t2_inst_seg,orgasegment,2,orgfm run t2-inst-seg orgasegment --backbone resnet50 --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+ConvNeXt V2,convnextv2_base,t2_inst_seg,orgasegment,0,orgfm run t2-inst-seg orgasegment --backbone convnextv2_base --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+ConvNeXt V2,convnextv2_base,t2_inst_seg,orgasegment,1,orgfm run t2-inst-seg orgasegment --backbone convnextv2_base --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+ConvNeXt V2,convnextv2_base,t2_inst_seg,orgasegment,2,orgfm run t2-inst-seg orgasegment --backbone convnextv2_base --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+scratch-DINOv2,scratch_dinov2,t2_inst_seg,orgasegment,0,orgfm run t2-inst-seg orgasegment --backbone scratch_dinov2 --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+scratch-DINOv2,scratch_dinov2,t2_inst_seg,orgasegment,1,orgfm run t2-inst-seg orgasegment --backbone scratch_dinov2 --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+scratch-DINOv2,scratch_dinov2,t2_inst_seg,orgasegment,2,orgfm run t2-inst-seg orgasegment --backbone scratch_dinov2 --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+scratch-DINOv3,scratch_dinov3,t2_inst_seg,orgasegment,0,orgfm run t2-inst-seg orgasegment --backbone scratch_dinov3 --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+scratch-DINOv3,scratch_dinov3,t2_inst_seg,orgasegment,1,orgfm run t2-inst-seg orgasegment --backbone scratch_dinov3 --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+scratch-DINOv3,scratch_dinov3,t2_inst_seg,orgasegment,2,orgfm run t2-inst-seg orgasegment --backbone scratch_dinov3 --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+DINOv2,dinov2,t2_inst_seg,organoidnetdata_tiled,0,orgfm run t2-inst-seg organoidnetdata_tiled --backbone dinov2 --epochs 100 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+DINOv2,dinov2,t2_inst_seg,organoidnetdata_tiled,1,orgfm run t2-inst-seg organoidnetdata_tiled --backbone dinov2 --epochs 100 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+DINOv2,dinov2,t2_inst_seg,organoidnetdata_tiled,2,orgfm run t2-inst-seg organoidnetdata_tiled --backbone dinov2 --epochs 100 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+OrgFM-d2,orgfm_d2_lr1e-4_t10_p128_bs128_sqrt_ep25,t2_inst_seg,organoidnetdata_tiled,0,orgfm run t2-inst-seg organoidnetdata_tiled --backbone orgfm_d2_lr1e-4_t10_p128_bs128_sqrt_ep25 --epochs 100 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+OrgFM-d2,orgfm_d2_lr1e-4_t10_p128_bs128_sqrt_ep25,t2_inst_seg,organoidnetdata_tiled,1,orgfm run t2-inst-seg organoidnetdata_tiled --backbone orgfm_d2_lr1e-4_t10_p128_bs128_sqrt_ep25 --epochs 100 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+OrgFM-d2,orgfm_d2_lr1e-4_t10_p128_bs128_sqrt_ep25,t2_inst_seg,organoidnetdata_tiled,2,orgfm run t2-inst-seg organoidnetdata_tiled --backbone orgfm_d2_lr1e-4_t10_p128_bs128_sqrt_ep25 --epochs 100 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+LoRA (D2),dinov2_lora_lr0.0005_s0,t2_inst_seg,organoidnetdata_tiled,0,orgfm run t2-inst-seg organoidnetdata_tiled --backbone dinov2_lora_lr0.0005_s0 --epochs 100 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+LoRA (D2),dinov2_lora_lr0.0005_s0,t2_inst_seg,organoidnetdata_tiled,1,orgfm run t2-inst-seg organoidnetdata_tiled --backbone dinov2_lora_lr0.0005_s0 --epochs 100 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+LoRA (D2),dinov2_lora_lr0.0005_s0,t2_inst_seg,organoidnetdata_tiled,2,orgfm run t2-inst-seg organoidnetdata_tiled --backbone dinov2_lora_lr0.0005_s0 --epochs 100 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+Full-FT (D2),dinov2_fullft_lr1e-05_s0,t2_inst_seg,organoidnetdata_tiled,0,orgfm run t2-inst-seg organoidnetdata_tiled --backbone dinov2_fullft_lr1e-05_s0 --epochs 100 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+Full-FT (D2),dinov2_fullft_lr1e-05_s0,t2_inst_seg,organoidnetdata_tiled,1,orgfm run t2-inst-seg organoidnetdata_tiled --backbone dinov2_fullft_lr1e-05_s0 --epochs 100 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+Full-FT (D2),dinov2_fullft_lr1e-05_s0,t2_inst_seg,organoidnetdata_tiled,2,orgfm run t2-inst-seg organoidnetdata_tiled --backbone dinov2_fullft_lr1e-05_s0 --epochs 100 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+DINOv3,dinov3,t2_inst_seg,organoidnetdata_tiled,0,orgfm run t2-inst-seg organoidnetdata_tiled --backbone dinov3 --epochs 100 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+DINOv3,dinov3,t2_inst_seg,organoidnetdata_tiled,1,orgfm run t2-inst-seg organoidnetdata_tiled --backbone dinov3 --epochs 100 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+DINOv3,dinov3,t2_inst_seg,organoidnetdata_tiled,2,orgfm run t2-inst-seg organoidnetdata_tiled --backbone dinov3 --epochs 100 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+OrgFM-d3,orgfm_d3_lr2e-4_t10_p128_bs512_sqrt_ep25,t2_inst_seg,organoidnetdata_tiled,0,orgfm run t2-inst-seg organoidnetdata_tiled --backbone orgfm_d3_lr2e-4_t10_p128_bs512_sqrt_ep25 --epochs 100 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+OrgFM-d3,orgfm_d3_lr2e-4_t10_p128_bs512_sqrt_ep25,t2_inst_seg,organoidnetdata_tiled,1,orgfm run t2-inst-seg organoidnetdata_tiled --backbone orgfm_d3_lr2e-4_t10_p128_bs512_sqrt_ep25 --epochs 100 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+OrgFM-d3,orgfm_d3_lr2e-4_t10_p128_bs512_sqrt_ep25,t2_inst_seg,organoidnetdata_tiled,2,orgfm run t2-inst-seg organoidnetdata_tiled --backbone orgfm_d3_lr2e-4_t10_p128_bs512_sqrt_ep25 --epochs 100 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+MAE,mae,t2_inst_seg,organoidnetdata_tiled,0,orgfm run t2-inst-seg organoidnetdata_tiled --backbone mae --epochs 100 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+MAE,mae,t2_inst_seg,organoidnetdata_tiled,1,orgfm run t2-inst-seg organoidnetdata_tiled --backbone mae --epochs 100 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+MAE,mae,t2_inst_seg,organoidnetdata_tiled,2,orgfm run t2-inst-seg organoidnetdata_tiled --backbone mae --epochs 100 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+MAE+adapter,mae_adapter_lr1e-4_t10_p128_bs512_sqrt,t2_inst_seg,organoidnetdata_tiled,0,orgfm run t2-inst-seg organoidnetdata_tiled --backbone mae_adapter_lr1e-4_t10_p128_bs512_sqrt --epochs 100 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+MAE+adapter,mae_adapter_lr1e-4_t10_p128_bs512_sqrt,t2_inst_seg,organoidnetdata_tiled,1,orgfm run t2-inst-seg organoidnetdata_tiled --backbone mae_adapter_lr1e-4_t10_p128_bs512_sqrt --epochs 100 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+MAE+adapter,mae_adapter_lr1e-4_t10_p128_bs512_sqrt,t2_inst_seg,organoidnetdata_tiled,2,orgfm run t2-inst-seg organoidnetdata_tiled --backbone mae_adapter_lr1e-4_t10_p128_bs512_sqrt --epochs 100 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+CLIP,clip,t2_inst_seg,organoidnetdata_tiled,0,orgfm run t2-inst-seg organoidnetdata_tiled --backbone clip --epochs 100 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+CLIP,clip,t2_inst_seg,organoidnetdata_tiled,1,orgfm run t2-inst-seg organoidnetdata_tiled --backbone clip --epochs 100 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+CLIP,clip,t2_inst_seg,organoidnetdata_tiled,2,orgfm run t2-inst-seg organoidnetdata_tiled --backbone clip --epochs 100 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+CLIP+adapter,clip_adapter_lr2e-4_t05_p128_bs128_sqrt,t2_inst_seg,organoidnetdata_tiled,0,orgfm run t2-inst-seg organoidnetdata_tiled --backbone clip_adapter_lr2e-4_t05_p128_bs128_sqrt --epochs 100 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+CLIP+adapter,clip_adapter_lr2e-4_t05_p128_bs128_sqrt,t2_inst_seg,organoidnetdata_tiled,1,orgfm run t2-inst-seg organoidnetdata_tiled --backbone clip_adapter_lr2e-4_t05_p128_bs128_sqrt --epochs 100 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+CLIP+adapter,clip_adapter_lr2e-4_t05_p128_bs128_sqrt,t2_inst_seg,organoidnetdata_tiled,2,orgfm run t2-inst-seg organoidnetdata_tiled --backbone clip_adapter_lr2e-4_t05_p128_bs128_sqrt --epochs 100 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+CellPose-SAM,cellpose,t2_inst_seg,organoidnetdata_tiled,0,orgfm run t2-inst-seg organoidnetdata_tiled --backbone cellpose --epochs 100 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+CellPose-SAM,cellpose,t2_inst_seg,organoidnetdata_tiled,1,orgfm run t2-inst-seg organoidnetdata_tiled --backbone cellpose --epochs 100 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+CellPose-SAM,cellpose,t2_inst_seg,organoidnetdata_tiled,2,orgfm run t2-inst-seg organoidnetdata_tiled --backbone cellpose --epochs 100 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+CellPose+adapter,cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt,t2_inst_seg,organoidnetdata_tiled,0,orgfm run t2-inst-seg organoidnetdata_tiled --backbone cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt --epochs 100 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+CellPose+adapter,cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt,t2_inst_seg,organoidnetdata_tiled,1,orgfm run t2-inst-seg organoidnetdata_tiled --backbone cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt --epochs 100 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+CellPose+adapter,cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt,t2_inst_seg,organoidnetdata_tiled,2,orgfm run t2-inst-seg organoidnetdata_tiled --backbone cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt --epochs 100 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+CONCH,conch,t2_inst_seg,organoidnetdata_tiled,0,orgfm run t2-inst-seg organoidnetdata_tiled --backbone conch --epochs 100 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+CONCH,conch,t2_inst_seg,organoidnetdata_tiled,1,orgfm run t2-inst-seg organoidnetdata_tiled --backbone conch --epochs 100 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+CONCH,conch,t2_inst_seg,organoidnetdata_tiled,2,orgfm run t2-inst-seg organoidnetdata_tiled --backbone conch --epochs 100 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+Virchow2,virchow,t2_inst_seg,organoidnetdata_tiled,0,orgfm run t2-inst-seg organoidnetdata_tiled --backbone virchow --epochs 100 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+Virchow2,virchow,t2_inst_seg,organoidnetdata_tiled,1,orgfm run t2-inst-seg organoidnetdata_tiled --backbone virchow --epochs 100 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+Virchow2,virchow,t2_inst_seg,organoidnetdata_tiled,2,orgfm run t2-inst-seg organoidnetdata_tiled --backbone virchow --epochs 100 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+BiomedCLIP,biomedclip,t2_inst_seg,organoidnetdata_tiled,0,orgfm run t2-inst-seg organoidnetdata_tiled --backbone biomedclip --epochs 100 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+BiomedCLIP,biomedclip,t2_inst_seg,organoidnetdata_tiled,1,orgfm run t2-inst-seg organoidnetdata_tiled --backbone biomedclip --epochs 100 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+BiomedCLIP,biomedclip,t2_inst_seg,organoidnetdata_tiled,2,orgfm run t2-inst-seg organoidnetdata_tiled --backbone biomedclip --epochs 100 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+ResNet-50,resnet50,t2_inst_seg,organoidnetdata_tiled,0,orgfm run t2-inst-seg organoidnetdata_tiled --backbone resnet50 --epochs 100 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+ResNet-50,resnet50,t2_inst_seg,organoidnetdata_tiled,1,orgfm run t2-inst-seg organoidnetdata_tiled --backbone resnet50 --epochs 100 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+ResNet-50,resnet50,t2_inst_seg,organoidnetdata_tiled,2,orgfm run t2-inst-seg organoidnetdata_tiled --backbone resnet50 --epochs 100 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+ConvNeXt V2,convnextv2_base,t2_inst_seg,organoidnetdata_tiled,0,orgfm run t2-inst-seg organoidnetdata_tiled --backbone convnextv2_base --epochs 100 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+ConvNeXt V2,convnextv2_base,t2_inst_seg,organoidnetdata_tiled,1,orgfm run t2-inst-seg organoidnetdata_tiled --backbone convnextv2_base --epochs 100 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+ConvNeXt V2,convnextv2_base,t2_inst_seg,organoidnetdata_tiled,2,orgfm run t2-inst-seg organoidnetdata_tiled --backbone convnextv2_base --epochs 100 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+scratch-DINOv2,scratch_dinov2,t2_inst_seg,organoidnetdata_tiled,0,orgfm run t2-inst-seg organoidnetdata_tiled --backbone scratch_dinov2 --epochs 100 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+scratch-DINOv2,scratch_dinov2,t2_inst_seg,organoidnetdata_tiled,1,orgfm run t2-inst-seg organoidnetdata_tiled --backbone scratch_dinov2 --epochs 100 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+scratch-DINOv2,scratch_dinov2,t2_inst_seg,organoidnetdata_tiled,2,orgfm run t2-inst-seg organoidnetdata_tiled --backbone scratch_dinov2 --epochs 100 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+scratch-DINOv3,scratch_dinov3,t2_inst_seg,organoidnetdata_tiled,0,orgfm run t2-inst-seg organoidnetdata_tiled --backbone scratch_dinov3 --epochs 100 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+scratch-DINOv3,scratch_dinov3,t2_inst_seg,organoidnetdata_tiled,1,orgfm run t2-inst-seg organoidnetdata_tiled --backbone scratch_dinov3 --epochs 100 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+scratch-DINOv3,scratch_dinov3,t2_inst_seg,organoidnetdata_tiled,2,orgfm run t2-inst-seg organoidnetdata_tiled --backbone scratch_dinov3 --epochs 100 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+DINOv2,dinov2,t2_inst_seg,organoid_ds_pdac,0,orgfm run t2-inst-seg organoid_ds_pdac --backbone dinov2 --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+DINOv2,dinov2,t2_inst_seg,organoid_ds_pdac,1,orgfm run t2-inst-seg organoid_ds_pdac --backbone dinov2 --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+DINOv2,dinov2,t2_inst_seg,organoid_ds_pdac,2,orgfm run t2-inst-seg organoid_ds_pdac --backbone dinov2 --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+OrgFM-d2,orgfm_d2_lr1e-4_t10_p128_bs128_sqrt_ep25,t2_inst_seg,organoid_ds_pdac,0,orgfm run t2-inst-seg organoid_ds_pdac --backbone orgfm_d2_lr1e-4_t10_p128_bs128_sqrt_ep25 --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+OrgFM-d2,orgfm_d2_lr1e-4_t10_p128_bs128_sqrt_ep25,t2_inst_seg,organoid_ds_pdac,1,orgfm run t2-inst-seg organoid_ds_pdac --backbone orgfm_d2_lr1e-4_t10_p128_bs128_sqrt_ep25 --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+OrgFM-d2,orgfm_d2_lr1e-4_t10_p128_bs128_sqrt_ep25,t2_inst_seg,organoid_ds_pdac,2,orgfm run t2-inst-seg organoid_ds_pdac --backbone orgfm_d2_lr1e-4_t10_p128_bs128_sqrt_ep25 --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+LoRA (D2),dinov2_lora_lr0.0005_s0,t2_inst_seg,organoid_ds_pdac,0,orgfm run t2-inst-seg organoid_ds_pdac --backbone dinov2_lora_lr0.0005_s0 --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+LoRA (D2),dinov2_lora_lr0.0005_s0,t2_inst_seg,organoid_ds_pdac,1,orgfm run t2-inst-seg organoid_ds_pdac --backbone dinov2_lora_lr0.0005_s0 --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+LoRA (D2),dinov2_lora_lr0.0005_s0,t2_inst_seg,organoid_ds_pdac,2,orgfm run t2-inst-seg organoid_ds_pdac --backbone dinov2_lora_lr0.0005_s0 --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+Full-FT (D2),dinov2_fullft_lr1e-05_s0,t2_inst_seg,organoid_ds_pdac,0,orgfm run t2-inst-seg organoid_ds_pdac --backbone dinov2_fullft_lr1e-05_s0 --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+Full-FT (D2),dinov2_fullft_lr1e-05_s0,t2_inst_seg,organoid_ds_pdac,1,orgfm run t2-inst-seg organoid_ds_pdac --backbone dinov2_fullft_lr1e-05_s0 --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+Full-FT (D2),dinov2_fullft_lr1e-05_s0,t2_inst_seg,organoid_ds_pdac,2,orgfm run t2-inst-seg organoid_ds_pdac --backbone dinov2_fullft_lr1e-05_s0 --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+DINOv3,dinov3,t2_inst_seg,organoid_ds_pdac,0,orgfm run t2-inst-seg organoid_ds_pdac --backbone dinov3 --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+DINOv3,dinov3,t2_inst_seg,organoid_ds_pdac,1,orgfm run t2-inst-seg organoid_ds_pdac --backbone dinov3 --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+DINOv3,dinov3,t2_inst_seg,organoid_ds_pdac,2,orgfm run t2-inst-seg organoid_ds_pdac --backbone dinov3 --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+OrgFM-d3,orgfm_d3_lr2e-4_t10_p128_bs512_sqrt_ep25,t2_inst_seg,organoid_ds_pdac,0,orgfm run t2-inst-seg organoid_ds_pdac --backbone orgfm_d3_lr2e-4_t10_p128_bs512_sqrt_ep25 --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+OrgFM-d3,orgfm_d3_lr2e-4_t10_p128_bs512_sqrt_ep25,t2_inst_seg,organoid_ds_pdac,1,orgfm run t2-inst-seg organoid_ds_pdac --backbone orgfm_d3_lr2e-4_t10_p128_bs512_sqrt_ep25 --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+OrgFM-d3,orgfm_d3_lr2e-4_t10_p128_bs512_sqrt_ep25,t2_inst_seg,organoid_ds_pdac,2,orgfm run t2-inst-seg organoid_ds_pdac --backbone orgfm_d3_lr2e-4_t10_p128_bs512_sqrt_ep25 --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+MAE,mae,t2_inst_seg,organoid_ds_pdac,0,orgfm run t2-inst-seg organoid_ds_pdac --backbone mae --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+MAE,mae,t2_inst_seg,organoid_ds_pdac,1,orgfm run t2-inst-seg organoid_ds_pdac --backbone mae --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+MAE,mae,t2_inst_seg,organoid_ds_pdac,2,orgfm run t2-inst-seg organoid_ds_pdac --backbone mae --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+MAE+adapter,mae_adapter_lr1e-4_t10_p128_bs512_sqrt,t2_inst_seg,organoid_ds_pdac,0,orgfm run t2-inst-seg organoid_ds_pdac --backbone mae_adapter_lr1e-4_t10_p128_bs512_sqrt --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+MAE+adapter,mae_adapter_lr1e-4_t10_p128_bs512_sqrt,t2_inst_seg,organoid_ds_pdac,1,orgfm run t2-inst-seg organoid_ds_pdac --backbone mae_adapter_lr1e-4_t10_p128_bs512_sqrt --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+MAE+adapter,mae_adapter_lr1e-4_t10_p128_bs512_sqrt,t2_inst_seg,organoid_ds_pdac,2,orgfm run t2-inst-seg organoid_ds_pdac --backbone mae_adapter_lr1e-4_t10_p128_bs512_sqrt --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+CLIP,clip,t2_inst_seg,organoid_ds_pdac,0,orgfm run t2-inst-seg organoid_ds_pdac --backbone clip --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+CLIP,clip,t2_inst_seg,organoid_ds_pdac,1,orgfm run t2-inst-seg organoid_ds_pdac --backbone clip --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+CLIP,clip,t2_inst_seg,organoid_ds_pdac,2,orgfm run t2-inst-seg organoid_ds_pdac --backbone clip --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+CLIP+adapter,clip_adapter_lr2e-4_t05_p128_bs128_sqrt,t2_inst_seg,organoid_ds_pdac,0,orgfm run t2-inst-seg organoid_ds_pdac --backbone clip_adapter_lr2e-4_t05_p128_bs128_sqrt --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+CLIP+adapter,clip_adapter_lr2e-4_t05_p128_bs128_sqrt,t2_inst_seg,organoid_ds_pdac,1,orgfm run t2-inst-seg organoid_ds_pdac --backbone clip_adapter_lr2e-4_t05_p128_bs128_sqrt --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+CLIP+adapter,clip_adapter_lr2e-4_t05_p128_bs128_sqrt,t2_inst_seg,organoid_ds_pdac,2,orgfm run t2-inst-seg organoid_ds_pdac --backbone clip_adapter_lr2e-4_t05_p128_bs128_sqrt --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+CellPose-SAM,cellpose,t2_inst_seg,organoid_ds_pdac,0,orgfm run t2-inst-seg organoid_ds_pdac --backbone cellpose --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+CellPose-SAM,cellpose,t2_inst_seg,organoid_ds_pdac,1,orgfm run t2-inst-seg organoid_ds_pdac --backbone cellpose --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+CellPose-SAM,cellpose,t2_inst_seg,organoid_ds_pdac,2,orgfm run t2-inst-seg organoid_ds_pdac --backbone cellpose --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+CellPose+adapter,cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt,t2_inst_seg,organoid_ds_pdac,0,orgfm run t2-inst-seg organoid_ds_pdac --backbone cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+CellPose+adapter,cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt,t2_inst_seg,organoid_ds_pdac,1,orgfm run t2-inst-seg organoid_ds_pdac --backbone cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+CellPose+adapter,cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt,t2_inst_seg,organoid_ds_pdac,2,orgfm run t2-inst-seg organoid_ds_pdac --backbone cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+CONCH,conch,t2_inst_seg,organoid_ds_pdac,0,orgfm run t2-inst-seg organoid_ds_pdac --backbone conch --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+CONCH,conch,t2_inst_seg,organoid_ds_pdac,1,orgfm run t2-inst-seg organoid_ds_pdac --backbone conch --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+CONCH,conch,t2_inst_seg,organoid_ds_pdac,2,orgfm run t2-inst-seg organoid_ds_pdac --backbone conch --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+Virchow2,virchow,t2_inst_seg,organoid_ds_pdac,0,orgfm run t2-inst-seg organoid_ds_pdac --backbone virchow --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+Virchow2,virchow,t2_inst_seg,organoid_ds_pdac,1,orgfm run t2-inst-seg organoid_ds_pdac --backbone virchow --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+Virchow2,virchow,t2_inst_seg,organoid_ds_pdac,2,orgfm run t2-inst-seg organoid_ds_pdac --backbone virchow --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+BiomedCLIP,biomedclip,t2_inst_seg,organoid_ds_pdac,0,orgfm run t2-inst-seg organoid_ds_pdac --backbone biomedclip --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+BiomedCLIP,biomedclip,t2_inst_seg,organoid_ds_pdac,1,orgfm run t2-inst-seg organoid_ds_pdac --backbone biomedclip --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+BiomedCLIP,biomedclip,t2_inst_seg,organoid_ds_pdac,2,orgfm run t2-inst-seg organoid_ds_pdac --backbone biomedclip --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+ResNet-50,resnet50,t2_inst_seg,organoid_ds_pdac,0,orgfm run t2-inst-seg organoid_ds_pdac --backbone resnet50 --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+ResNet-50,resnet50,t2_inst_seg,organoid_ds_pdac,1,orgfm run t2-inst-seg organoid_ds_pdac --backbone resnet50 --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+ResNet-50,resnet50,t2_inst_seg,organoid_ds_pdac,2,orgfm run t2-inst-seg organoid_ds_pdac --backbone resnet50 --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+ConvNeXt V2,convnextv2_base,t2_inst_seg,organoid_ds_pdac,0,orgfm run t2-inst-seg organoid_ds_pdac --backbone convnextv2_base --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+ConvNeXt V2,convnextv2_base,t2_inst_seg,organoid_ds_pdac,1,orgfm run t2-inst-seg organoid_ds_pdac --backbone convnextv2_base --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+ConvNeXt V2,convnextv2_base,t2_inst_seg,organoid_ds_pdac,2,orgfm run t2-inst-seg organoid_ds_pdac --backbone convnextv2_base --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+scratch-DINOv2,scratch_dinov2,t2_inst_seg,organoid_ds_pdac,0,orgfm run t2-inst-seg organoid_ds_pdac --backbone scratch_dinov2 --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+scratch-DINOv2,scratch_dinov2,t2_inst_seg,organoid_ds_pdac,1,orgfm run t2-inst-seg organoid_ds_pdac --backbone scratch_dinov2 --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+scratch-DINOv2,scratch_dinov2,t2_inst_seg,organoid_ds_pdac,2,orgfm run t2-inst-seg organoid_ds_pdac --backbone scratch_dinov2 --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+scratch-DINOv3,scratch_dinov3,t2_inst_seg,organoid_ds_pdac,0,orgfm run t2-inst-seg organoid_ds_pdac --backbone scratch_dinov3 --epochs 50 --batch-size 4 --lr 0.0001 --seed 0 --freeze-backbone
+scratch-DINOv3,scratch_dinov3,t2_inst_seg,organoid_ds_pdac,1,orgfm run t2-inst-seg organoid_ds_pdac --backbone scratch_dinov3 --epochs 50 --batch-size 4 --lr 0.0001 --seed 1 --freeze-backbone
+scratch-DINOv3,scratch_dinov3,t2_inst_seg,organoid_ds_pdac,2,orgfm run t2-inst-seg organoid_ds_pdac --backbone scratch_dinov3 --epochs 50 --batch-size 4 --lr 0.0001 --seed 2 --freeze-backbone
+DINOv2,dinov2,t2_sem_seg,brain1400,0,orgfm run t2-sem-seg brain1400 --backbone dinov2 --epochs 50 --batch-size 8 --lr 0.0001 --seed 0 --freeze-backbone
+DINOv2,dinov2,t2_sem_seg,brain1400,1,orgfm run t2-sem-seg brain1400 --backbone dinov2 --epochs 50 --batch-size 8 --lr 0.0001 --seed 1 --freeze-backbone
+DINOv2,dinov2,t2_sem_seg,brain1400,2,orgfm run t2-sem-seg brain1400 --backbone dinov2 --epochs 50 --batch-size 8 --lr 0.0001 --seed 2 --freeze-backbone
+OrgFM-d2,orgfm_d2_lr1e-4_t10_p128_bs128_sqrt_ep25,t2_sem_seg,brain1400,0,orgfm run t2-sem-seg brain1400 --backbone orgfm_d2_lr1e-4_t10_p128_bs128_sqrt_ep25 --epochs 50 --batch-size 8 --lr 0.0001 --seed 0 --freeze-backbone
+OrgFM-d2,orgfm_d2_lr1e-4_t10_p128_bs128_sqrt_ep25,t2_sem_seg,brain1400,1,orgfm run t2-sem-seg brain1400 --backbone orgfm_d2_lr1e-4_t10_p128_bs128_sqrt_ep25 --epochs 50 --batch-size 8 --lr 0.0001 --seed 1 --freeze-backbone
+OrgFM-d2,orgfm_d2_lr1e-4_t10_p128_bs128_sqrt_ep25,t2_sem_seg,brain1400,2,orgfm run t2-sem-seg brain1400 --backbone orgfm_d2_lr1e-4_t10_p128_bs128_sqrt_ep25 --epochs 50 --batch-size 8 --lr 0.0001 --seed 2 --freeze-backbone
+LoRA (D2),dinov2_lora_lr0.0005_s0,t2_sem_seg,brain1400,0,orgfm run t2-sem-seg brain1400 --backbone dinov2_lora_lr0.0005_s0 --epochs 50 --batch-size 8 --lr 0.0001 --seed 0 --freeze-backbone
+LoRA (D2),dinov2_lora_lr0.0005_s0,t2_sem_seg,brain1400,1,orgfm run t2-sem-seg brain1400 --backbone dinov2_lora_lr0.0005_s0 --epochs 50 --batch-size 8 --lr 0.0001 --seed 1 --freeze-backbone
+LoRA (D2),dinov2_lora_lr0.0005_s0,t2_sem_seg,brain1400,2,orgfm run t2-sem-seg brain1400 --backbone dinov2_lora_lr0.0005_s0 --epochs 50 --batch-size 8 --lr 0.0001 --seed 2 --freeze-backbone
+Full-FT (D2),dinov2_fullft_lr1e-05_s0,t2_sem_seg,brain1400,0,orgfm run t2-sem-seg brain1400 --backbone dinov2_fullft_lr1e-05_s0 --epochs 50 --batch-size 8 --lr 0.0001 --seed 0 --freeze-backbone
+Full-FT (D2),dinov2_fullft_lr1e-05_s0,t2_sem_seg,brain1400,1,orgfm run t2-sem-seg brain1400 --backbone dinov2_fullft_lr1e-05_s0 --epochs 50 --batch-size 8 --lr 0.0001 --seed 1 --freeze-backbone
+Full-FT (D2),dinov2_fullft_lr1e-05_s0,t2_sem_seg,brain1400,2,orgfm run t2-sem-seg brain1400 --backbone dinov2_fullft_lr1e-05_s0 --epochs 50 --batch-size 8 --lr 0.0001 --seed 2 --freeze-backbone
+DINOv3,dinov3,t2_sem_seg,brain1400,0,orgfm run t2-sem-seg brain1400 --backbone dinov3 --epochs 50 --batch-size 8 --lr 0.0001 --seed 0 --freeze-backbone
+DINOv3,dinov3,t2_sem_seg,brain1400,1,orgfm run t2-sem-seg brain1400 --backbone dinov3 --epochs 50 --batch-size 8 --lr 0.0001 --seed 1 --freeze-backbone
+DINOv3,dinov3,t2_sem_seg,brain1400,2,orgfm run t2-sem-seg brain1400 --backbone dinov3 --epochs 50 --batch-size 8 --lr 0.0001 --seed 2 --freeze-backbone
+OrgFM-d3,orgfm_d3_lr2e-4_t10_p128_bs512_sqrt_ep25,t2_sem_seg,brain1400,0,orgfm run t2-sem-seg brain1400 --backbone orgfm_d3_lr2e-4_t10_p128_bs512_sqrt_ep25 --epochs 50 --batch-size 8 --lr 0.0001 --seed 0 --freeze-backbone
+OrgFM-d3,orgfm_d3_lr2e-4_t10_p128_bs512_sqrt_ep25,t2_sem_seg,brain1400,1,orgfm run t2-sem-seg brain1400 --backbone orgfm_d3_lr2e-4_t10_p128_bs512_sqrt_ep25 --epochs 50 --batch-size 8 --lr 0.0001 --seed 1 --freeze-backbone
+OrgFM-d3,orgfm_d3_lr2e-4_t10_p128_bs512_sqrt_ep25,t2_sem_seg,brain1400,2,orgfm run t2-sem-seg brain1400 --backbone orgfm_d3_lr2e-4_t10_p128_bs512_sqrt_ep25 --epochs 50 --batch-size 8 --lr 0.0001 --seed 2 --freeze-backbone
+MAE,mae,t2_sem_seg,brain1400,0,orgfm run t2-sem-seg brain1400 --backbone mae --epochs 50 --batch-size 8 --lr 0.0001 --seed 0 --freeze-backbone
+MAE,mae,t2_sem_seg,brain1400,1,orgfm run t2-sem-seg brain1400 --backbone mae --epochs 50 --batch-size 8 --lr 0.0001 --seed 1 --freeze-backbone
+MAE,mae,t2_sem_seg,brain1400,2,orgfm run t2-sem-seg brain1400 --backbone mae --epochs 50 --batch-size 8 --lr 0.0001 --seed 2 --freeze-backbone
+MAE+adapter,mae_adapter_lr1e-4_t10_p128_bs512_sqrt,t2_sem_seg,brain1400,0,orgfm run t2-sem-seg brain1400 --backbone mae_adapter_lr1e-4_t10_p128_bs512_sqrt --epochs 50 --batch-size 8 --lr 0.0001 --seed 0 --freeze-backbone
+MAE+adapter,mae_adapter_lr1e-4_t10_p128_bs512_sqrt,t2_sem_seg,brain1400,1,orgfm run t2-sem-seg brain1400 --backbone mae_adapter_lr1e-4_t10_p128_bs512_sqrt --epochs 50 --batch-size 8 --lr 0.0001 --seed 1 --freeze-backbone
+MAE+adapter,mae_adapter_lr1e-4_t10_p128_bs512_sqrt,t2_sem_seg,brain1400,2,orgfm run t2-sem-seg brain1400 --backbone mae_adapter_lr1e-4_t10_p128_bs512_sqrt --epochs 50 --batch-size 8 --lr 0.0001 --seed 2 --freeze-backbone
+CLIP,clip,t2_sem_seg,brain1400,0,orgfm run t2-sem-seg brain1400 --backbone clip --epochs 50 --batch-size 8 --lr 0.0001 --seed 0 --freeze-backbone
+CLIP,clip,t2_sem_seg,brain1400,1,orgfm run t2-sem-seg brain1400 --backbone clip --epochs 50 --batch-size 8 --lr 0.0001 --seed 1 --freeze-backbone
+CLIP,clip,t2_sem_seg,brain1400,2,orgfm run t2-sem-seg brain1400 --backbone clip --epochs 50 --batch-size 8 --lr 0.0001 --seed 2 --freeze-backbone
+CLIP+adapter,clip_adapter_lr2e-4_t05_p128_bs128_sqrt,t2_sem_seg,brain1400,0,orgfm run t2-sem-seg brain1400 --backbone clip_adapter_lr2e-4_t05_p128_bs128_sqrt --epochs 50 --batch-size 8 --lr 0.0001 --seed 0 --freeze-backbone
+CLIP+adapter,clip_adapter_lr2e-4_t05_p128_bs128_sqrt,t2_sem_seg,brain1400,1,orgfm run t2-sem-seg brain1400 --backbone clip_adapter_lr2e-4_t05_p128_bs128_sqrt --epochs 50 --batch-size 8 --lr 0.0001 --seed 1 --freeze-backbone
+CLIP+adapter,clip_adapter_lr2e-4_t05_p128_bs128_sqrt,t2_sem_seg,brain1400,2,orgfm run t2-sem-seg brain1400 --backbone clip_adapter_lr2e-4_t05_p128_bs128_sqrt --epochs 50 --batch-size 8 --lr 0.0001 --seed 2 --freeze-backbone
+CellPose-SAM,cellpose,t2_sem_seg,brain1400,0,orgfm run t2-sem-seg brain1400 --backbone cellpose --epochs 50 --batch-size 8 --lr 0.0001 --seed 0 --freeze-backbone
+CellPose-SAM,cellpose,t2_sem_seg,brain1400,1,orgfm run t2-sem-seg brain1400 --backbone cellpose --epochs 50 --batch-size 8 --lr 0.0001 --seed 1 --freeze-backbone
+CellPose-SAM,cellpose,t2_sem_seg,brain1400,2,orgfm run t2-sem-seg brain1400 --backbone cellpose --epochs 50 --batch-size 8 --lr 0.0001 --seed 2 --freeze-backbone
+CellPose+adapter,cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt,t2_sem_seg,brain1400,0,orgfm run t2-sem-seg brain1400 --backbone cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt --epochs 50 --batch-size 8 --lr 0.0001 --seed 0 --freeze-backbone
+CellPose+adapter,cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt,t2_sem_seg,brain1400,1,orgfm run t2-sem-seg brain1400 --backbone cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt --epochs 50 --batch-size 8 --lr 0.0001 --seed 1 --freeze-backbone
+CellPose+adapter,cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt,t2_sem_seg,brain1400,2,orgfm run t2-sem-seg brain1400 --backbone cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt --epochs 50 --batch-size 8 --lr 0.0001 --seed 2 --freeze-backbone
+CONCH,conch,t2_sem_seg,brain1400,0,orgfm run t2-sem-seg brain1400 --backbone conch --epochs 50 --batch-size 8 --lr 0.0001 --seed 0 --freeze-backbone
+CONCH,conch,t2_sem_seg,brain1400,1,orgfm run t2-sem-seg brain1400 --backbone conch --epochs 50 --batch-size 8 --lr 0.0001 --seed 1 --freeze-backbone
+CONCH,conch,t2_sem_seg,brain1400,2,orgfm run t2-sem-seg brain1400 --backbone conch --epochs 50 --batch-size 8 --lr 0.0001 --seed 2 --freeze-backbone
+Virchow2,virchow,t2_sem_seg,brain1400,0,orgfm run t2-sem-seg brain1400 --backbone virchow --epochs 50 --batch-size 8 --lr 0.0001 --seed 0 --freeze-backbone
+Virchow2,virchow,t2_sem_seg,brain1400,1,orgfm run t2-sem-seg brain1400 --backbone virchow --epochs 50 --batch-size 8 --lr 0.0001 --seed 1 --freeze-backbone
+Virchow2,virchow,t2_sem_seg,brain1400,2,orgfm run t2-sem-seg brain1400 --backbone virchow --epochs 50 --batch-size 8 --lr 0.0001 --seed 2 --freeze-backbone
+BiomedCLIP,biomedclip,t2_sem_seg,brain1400,0,orgfm run t2-sem-seg brain1400 --backbone biomedclip --epochs 50 --batch-size 8 --lr 0.0001 --seed 0 --freeze-backbone
+BiomedCLIP,biomedclip,t2_sem_seg,brain1400,1,orgfm run t2-sem-seg brain1400 --backbone biomedclip --epochs 50 --batch-size 8 --lr 0.0001 --seed 1 --freeze-backbone
+BiomedCLIP,biomedclip,t2_sem_seg,brain1400,2,orgfm run t2-sem-seg brain1400 --backbone biomedclip --epochs 50 --batch-size 8 --lr 0.0001 --seed 2 --freeze-backbone
+ResNet-50,resnet50,t2_sem_seg,brain1400,0,orgfm run t2-sem-seg brain1400 --backbone resnet50 --epochs 50 --batch-size 8 --lr 0.0001 --seed 0 --freeze-backbone
+ResNet-50,resnet50,t2_sem_seg,brain1400,1,orgfm run t2-sem-seg brain1400 --backbone resnet50 --epochs 50 --batch-size 8 --lr 0.0001 --seed 1 --freeze-backbone
+ResNet-50,resnet50,t2_sem_seg,brain1400,2,orgfm run t2-sem-seg brain1400 --backbone resnet50 --epochs 50 --batch-size 8 --lr 0.0001 --seed 2 --freeze-backbone
+ConvNeXt V2,convnextv2_base,t2_sem_seg,brain1400,0,orgfm run t2-sem-seg brain1400 --backbone convnextv2_base --epochs 50 --batch-size 8 --lr 0.0001 --seed 0 --freeze-backbone
+ConvNeXt V2,convnextv2_base,t2_sem_seg,brain1400,1,orgfm run t2-sem-seg brain1400 --backbone convnextv2_base --epochs 50 --batch-size 8 --lr 0.0001 --seed 1 --freeze-backbone
+ConvNeXt V2,convnextv2_base,t2_sem_seg,brain1400,2,orgfm run t2-sem-seg brain1400 --backbone convnextv2_base --epochs 50 --batch-size 8 --lr 0.0001 --seed 2 --freeze-backbone
+scratch-DINOv2,scratch_dinov2,t2_sem_seg,brain1400,0,orgfm run t2-sem-seg brain1400 --backbone scratch_dinov2 --epochs 50 --batch-size 8 --lr 0.0001 --seed 0 --freeze-backbone
+scratch-DINOv2,scratch_dinov2,t2_sem_seg,brain1400,1,orgfm run t2-sem-seg brain1400 --backbone scratch_dinov2 --epochs 50 --batch-size 8 --lr 0.0001 --seed 1 --freeze-backbone
+scratch-DINOv2,scratch_dinov2,t2_sem_seg,brain1400,2,orgfm run t2-sem-seg brain1400 --backbone scratch_dinov2 --epochs 50 --batch-size 8 --lr 0.0001 --seed 2 --freeze-backbone
+scratch-DINOv3,scratch_dinov3,t2_sem_seg,brain1400,0,orgfm run t2-sem-seg brain1400 --backbone scratch_dinov3 --epochs 50 --batch-size 8 --lr 0.0001 --seed 0 --freeze-backbone
+scratch-DINOv3,scratch_dinov3,t2_sem_seg,brain1400,1,orgfm run t2-sem-seg brain1400 --backbone scratch_dinov3 --epochs 50 --batch-size 8 --lr 0.0001 --seed 1 --freeze-backbone
+scratch-DINOv3,scratch_dinov3,t2_sem_seg,brain1400,2,orgfm run t2-sem-seg brain1400 --backbone scratch_dinov3 --epochs 50 --batch-size 8 --lr 0.0001 --seed 2 --freeze-backbone
+DINOv2,dinov2,t2_sem_seg,cf_respiratory,0,orgfm run t2-sem-seg cf_respiratory --backbone dinov2 --epochs 50 --batch-size 8 --lr 0.0001 --seed 0 --freeze-backbone
+DINOv2,dinov2,t2_sem_seg,cf_respiratory,1,orgfm run t2-sem-seg cf_respiratory --backbone dinov2 --epochs 50 --batch-size 8 --lr 0.0001 --seed 1 --freeze-backbone
+DINOv2,dinov2,t2_sem_seg,cf_respiratory,2,orgfm run t2-sem-seg cf_respiratory --backbone dinov2 --epochs 50 --batch-size 8 --lr 0.0001 --seed 2 --freeze-backbone
+OrgFM-d2,orgfm_d2_lr1e-4_t10_p128_bs128_sqrt_ep25,t2_sem_seg,cf_respiratory,0,orgfm run t2-sem-seg cf_respiratory --backbone orgfm_d2_lr1e-4_t10_p128_bs128_sqrt_ep25 --epochs 50 --batch-size 8 --lr 0.0001 --seed 0 --freeze-backbone
+OrgFM-d2,orgfm_d2_lr1e-4_t10_p128_bs128_sqrt_ep25,t2_sem_seg,cf_respiratory,1,orgfm run t2-sem-seg cf_respiratory --backbone orgfm_d2_lr1e-4_t10_p128_bs128_sqrt_ep25 --epochs 50 --batch-size 8 --lr 0.0001 --seed 1 --freeze-backbone
+OrgFM-d2,orgfm_d2_lr1e-4_t10_p128_bs128_sqrt_ep25,t2_sem_seg,cf_respiratory,2,orgfm run t2-sem-seg cf_respiratory --backbone orgfm_d2_lr1e-4_t10_p128_bs128_sqrt_ep25 --epochs 50 --batch-size 8 --lr 0.0001 --seed 2 --freeze-backbone
+LoRA (D2),dinov2_lora_lr0.0005_s0,t2_sem_seg,cf_respiratory,0,orgfm run t2-sem-seg cf_respiratory --backbone dinov2_lora_lr0.0005_s0 --epochs 50 --batch-size 8 --lr 0.0001 --seed 0 --freeze-backbone
+LoRA (D2),dinov2_lora_lr0.0005_s0,t2_sem_seg,cf_respiratory,1,orgfm run t2-sem-seg cf_respiratory --backbone dinov2_lora_lr0.0005_s0 --epochs 50 --batch-size 8 --lr 0.0001 --seed 1 --freeze-backbone
+LoRA (D2),dinov2_lora_lr0.0005_s0,t2_sem_seg,cf_respiratory,2,orgfm run t2-sem-seg cf_respiratory --backbone dinov2_lora_lr0.0005_s0 --epochs 50 --batch-size 8 --lr 0.0001 --seed 2 --freeze-backbone
+Full-FT (D2),dinov2_fullft_lr1e-05_s0,t2_sem_seg,cf_respiratory,0,orgfm run t2-sem-seg cf_respiratory --backbone dinov2_fullft_lr1e-05_s0 --epochs 50 --batch-size 8 --lr 0.0001 --seed 0 --freeze-backbone
+Full-FT (D2),dinov2_fullft_lr1e-05_s0,t2_sem_seg,cf_respiratory,1,orgfm run t2-sem-seg cf_respiratory --backbone dinov2_fullft_lr1e-05_s0 --epochs 50 --batch-size 8 --lr 0.0001 --seed 1 --freeze-backbone
+Full-FT (D2),dinov2_fullft_lr1e-05_s0,t2_sem_seg,cf_respiratory,2,orgfm run t2-sem-seg cf_respiratory --backbone dinov2_fullft_lr1e-05_s0 --epochs 50 --batch-size 8 --lr 0.0001 --seed 2 --freeze-backbone
+DINOv3,dinov3,t2_sem_seg,cf_respiratory,0,orgfm run t2-sem-seg cf_respiratory --backbone dinov3 --epochs 50 --batch-size 8 --lr 0.0001 --seed 0 --freeze-backbone
+DINOv3,dinov3,t2_sem_seg,cf_respiratory,1,orgfm run t2-sem-seg cf_respiratory --backbone dinov3 --epochs 50 --batch-size 8 --lr 0.0001 --seed 1 --freeze-backbone
+DINOv3,dinov3,t2_sem_seg,cf_respiratory,2,orgfm run t2-sem-seg cf_respiratory --backbone dinov3 --epochs 50 --batch-size 8 --lr 0.0001 --seed 2 --freeze-backbone
+OrgFM-d3,orgfm_d3_lr2e-4_t10_p128_bs512_sqrt_ep25,t2_sem_seg,cf_respiratory,0,orgfm run t2-sem-seg cf_respiratory --backbone orgfm_d3_lr2e-4_t10_p128_bs512_sqrt_ep25 --epochs 50 --batch-size 8 --lr 0.0001 --seed 0 --freeze-backbone
+OrgFM-d3,orgfm_d3_lr2e-4_t10_p128_bs512_sqrt_ep25,t2_sem_seg,cf_respiratory,1,orgfm run t2-sem-seg cf_respiratory --backbone orgfm_d3_lr2e-4_t10_p128_bs512_sqrt_ep25 --epochs 50 --batch-size 8 --lr 0.0001 --seed 1 --freeze-backbone
+OrgFM-d3,orgfm_d3_lr2e-4_t10_p128_bs512_sqrt_ep25,t2_sem_seg,cf_respiratory,2,orgfm run t2-sem-seg cf_respiratory --backbone orgfm_d3_lr2e-4_t10_p128_bs512_sqrt_ep25 --epochs 50 --batch-size 8 --lr 0.0001 --seed 2 --freeze-backbone
+MAE,mae,t2_sem_seg,cf_respiratory,0,orgfm run t2-sem-seg cf_respiratory --backbone mae --epochs 50 --batch-size 8 --lr 0.0001 --seed 0 --freeze-backbone
+MAE,mae,t2_sem_seg,cf_respiratory,1,orgfm run t2-sem-seg cf_respiratory --backbone mae --epochs 50 --batch-size 8 --lr 0.0001 --seed 1 --freeze-backbone
+MAE,mae,t2_sem_seg,cf_respiratory,2,orgfm run t2-sem-seg cf_respiratory --backbone mae --epochs 50 --batch-size 8 --lr 0.0001 --seed 2 --freeze-backbone
+MAE+adapter,mae_adapter_lr1e-4_t10_p128_bs512_sqrt,t2_sem_seg,cf_respiratory,0,orgfm run t2-sem-seg cf_respiratory --backbone mae_adapter_lr1e-4_t10_p128_bs512_sqrt --epochs 50 --batch-size 8 --lr 0.0001 --seed 0 --freeze-backbone
+MAE+adapter,mae_adapter_lr1e-4_t10_p128_bs512_sqrt,t2_sem_seg,cf_respiratory,1,orgfm run t2-sem-seg cf_respiratory --backbone mae_adapter_lr1e-4_t10_p128_bs512_sqrt --epochs 50 --batch-size 8 --lr 0.0001 --seed 1 --freeze-backbone
+MAE+adapter,mae_adapter_lr1e-4_t10_p128_bs512_sqrt,t2_sem_seg,cf_respiratory,2,orgfm run t2-sem-seg cf_respiratory --backbone mae_adapter_lr1e-4_t10_p128_bs512_sqrt --epochs 50 --batch-size 8 --lr 0.0001 --seed 2 --freeze-backbone
+CLIP,clip,t2_sem_seg,cf_respiratory,0,orgfm run t2-sem-seg cf_respiratory --backbone clip --epochs 50 --batch-size 8 --lr 0.0001 --seed 0 --freeze-backbone
+CLIP,clip,t2_sem_seg,cf_respiratory,1,orgfm run t2-sem-seg cf_respiratory --backbone clip --epochs 50 --batch-size 8 --lr 0.0001 --seed 1 --freeze-backbone
+CLIP,clip,t2_sem_seg,cf_respiratory,2,orgfm run t2-sem-seg cf_respiratory --backbone clip --epochs 50 --batch-size 8 --lr 0.0001 --seed 2 --freeze-backbone
+CLIP+adapter,clip_adapter_lr2e-4_t05_p128_bs128_sqrt,t2_sem_seg,cf_respiratory,0,orgfm run t2-sem-seg cf_respiratory --backbone clip_adapter_lr2e-4_t05_p128_bs128_sqrt --epochs 50 --batch-size 8 --lr 0.0001 --seed 0 --freeze-backbone
+CLIP+adapter,clip_adapter_lr2e-4_t05_p128_bs128_sqrt,t2_sem_seg,cf_respiratory,1,orgfm run t2-sem-seg cf_respiratory --backbone clip_adapter_lr2e-4_t05_p128_bs128_sqrt --epochs 50 --batch-size 8 --lr 0.0001 --seed 1 --freeze-backbone
+CLIP+adapter,clip_adapter_lr2e-4_t05_p128_bs128_sqrt,t2_sem_seg,cf_respiratory,2,orgfm run t2-sem-seg cf_respiratory --backbone clip_adapter_lr2e-4_t05_p128_bs128_sqrt --epochs 50 --batch-size 8 --lr 0.0001 --seed 2 --freeze-backbone
+CellPose-SAM,cellpose,t2_sem_seg,cf_respiratory,0,orgfm run t2-sem-seg cf_respiratory --backbone cellpose --epochs 50 --batch-size 8 --lr 0.0001 --seed 0 --freeze-backbone
+CellPose-SAM,cellpose,t2_sem_seg,cf_respiratory,1,orgfm run t2-sem-seg cf_respiratory --backbone cellpose --epochs 50 --batch-size 8 --lr 0.0001 --seed 1 --freeze-backbone
+CellPose-SAM,cellpose,t2_sem_seg,cf_respiratory,2,orgfm run t2-sem-seg cf_respiratory --backbone cellpose --epochs 50 --batch-size 8 --lr 0.0001 --seed 2 --freeze-backbone
+CellPose+adapter,cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt,t2_sem_seg,cf_respiratory,0,orgfm run t2-sem-seg cf_respiratory --backbone cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt --epochs 50 --batch-size 8 --lr 0.0001 --seed 0 --freeze-backbone
+CellPose+adapter,cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt,t2_sem_seg,cf_respiratory,1,orgfm run t2-sem-seg cf_respiratory --backbone cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt --epochs 50 --batch-size 8 --lr 0.0001 --seed 1 --freeze-backbone
+CellPose+adapter,cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt,t2_sem_seg,cf_respiratory,2,orgfm run t2-sem-seg cf_respiratory --backbone cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt --epochs 50 --batch-size 8 --lr 0.0001 --seed 2 --freeze-backbone
+CONCH,conch,t2_sem_seg,cf_respiratory,0,orgfm run t2-sem-seg cf_respiratory --backbone conch --epochs 50 --batch-size 8 --lr 0.0001 --seed 0 --freeze-backbone
+CONCH,conch,t2_sem_seg,cf_respiratory,1,orgfm run t2-sem-seg cf_respiratory --backbone conch --epochs 50 --batch-size 8 --lr 0.0001 --seed 1 --freeze-backbone
+CONCH,conch,t2_sem_seg,cf_respiratory,2,orgfm run t2-sem-seg cf_respiratory --backbone conch --epochs 50 --batch-size 8 --lr 0.0001 --seed 2 --freeze-backbone
+Virchow2,virchow,t2_sem_seg,cf_respiratory,0,orgfm run t2-sem-seg cf_respiratory --backbone virchow --epochs 50 --batch-size 8 --lr 0.0001 --seed 0 --freeze-backbone
+Virchow2,virchow,t2_sem_seg,cf_respiratory,1,orgfm run t2-sem-seg cf_respiratory --backbone virchow --epochs 50 --batch-size 8 --lr 0.0001 --seed 1 --freeze-backbone
+Virchow2,virchow,t2_sem_seg,cf_respiratory,2,orgfm run t2-sem-seg cf_respiratory --backbone virchow --epochs 50 --batch-size 8 --lr 0.0001 --seed 2 --freeze-backbone
+BiomedCLIP,biomedclip,t2_sem_seg,cf_respiratory,0,orgfm run t2-sem-seg cf_respiratory --backbone biomedclip --epochs 50 --batch-size 8 --lr 0.0001 --seed 0 --freeze-backbone
+BiomedCLIP,biomedclip,t2_sem_seg,cf_respiratory,1,orgfm run t2-sem-seg cf_respiratory --backbone biomedclip --epochs 50 --batch-size 8 --lr 0.0001 --seed 1 --freeze-backbone
+BiomedCLIP,biomedclip,t2_sem_seg,cf_respiratory,2,orgfm run t2-sem-seg cf_respiratory --backbone biomedclip --epochs 50 --batch-size 8 --lr 0.0001 --seed 2 --freeze-backbone
+ResNet-50,resnet50,t2_sem_seg,cf_respiratory,0,orgfm run t2-sem-seg cf_respiratory --backbone resnet50 --epochs 50 --batch-size 8 --lr 0.0001 --seed 0 --freeze-backbone
+ResNet-50,resnet50,t2_sem_seg,cf_respiratory,1,orgfm run t2-sem-seg cf_respiratory --backbone resnet50 --epochs 50 --batch-size 8 --lr 0.0001 --seed 1 --freeze-backbone
+ResNet-50,resnet50,t2_sem_seg,cf_respiratory,2,orgfm run t2-sem-seg cf_respiratory --backbone resnet50 --epochs 50 --batch-size 8 --lr 0.0001 --seed 2 --freeze-backbone
+ConvNeXt V2,convnextv2_base,t2_sem_seg,cf_respiratory,0,orgfm run t2-sem-seg cf_respiratory --backbone convnextv2_base --epochs 50 --batch-size 8 --lr 0.0001 --seed 0 --freeze-backbone
+ConvNeXt V2,convnextv2_base,t2_sem_seg,cf_respiratory,1,orgfm run t2-sem-seg cf_respiratory --backbone convnextv2_base --epochs 50 --batch-size 8 --lr 0.0001 --seed 1 --freeze-backbone
+ConvNeXt V2,convnextv2_base,t2_sem_seg,cf_respiratory,2,orgfm run t2-sem-seg cf_respiratory --backbone convnextv2_base --epochs 50 --batch-size 8 --lr 0.0001 --seed 2 --freeze-backbone
+scratch-DINOv2,scratch_dinov2,t2_sem_seg,cf_respiratory,0,orgfm run t2-sem-seg cf_respiratory --backbone scratch_dinov2 --epochs 50 --batch-size 8 --lr 0.0001 --seed 0 --freeze-backbone
+scratch-DINOv2,scratch_dinov2,t2_sem_seg,cf_respiratory,1,orgfm run t2-sem-seg cf_respiratory --backbone scratch_dinov2 --epochs 50 --batch-size 8 --lr 0.0001 --seed 1 --freeze-backbone
+scratch-DINOv2,scratch_dinov2,t2_sem_seg,cf_respiratory,2,orgfm run t2-sem-seg cf_respiratory --backbone scratch_dinov2 --epochs 50 --batch-size 8 --lr 0.0001 --seed 2 --freeze-backbone
+scratch-DINOv3,scratch_dinov3,t2_sem_seg,cf_respiratory,0,orgfm run t2-sem-seg cf_respiratory --backbone scratch_dinov3 --epochs 50 --batch-size 8 --lr 0.0001 --seed 0 --freeze-backbone
+scratch-DINOv3,scratch_dinov3,t2_sem_seg,cf_respiratory,1,orgfm run t2-sem-seg cf_respiratory --backbone scratch_dinov3 --epochs 50 --batch-size 8 --lr 0.0001 --seed 1 --freeze-backbone
+scratch-DINOv3,scratch_dinov3,t2_sem_seg,cf_respiratory,2,orgfm run t2-sem-seg cf_respiratory --backbone scratch_dinov3 --epochs 50 --batch-size 8 --lr 0.0001 --seed 2 --freeze-backbone
+DINOv2,dinov2,t2_sem_seg,organolabeler,0,orgfm run t2-sem-seg organolabeler --backbone dinov2 --epochs 50 --batch-size 8 --lr 0.0001 --seed 0 --freeze-backbone
+DINOv2,dinov2,t2_sem_seg,organolabeler,1,orgfm run t2-sem-seg organolabeler --backbone dinov2 --epochs 50 --batch-size 8 --lr 0.0001 --seed 1 --freeze-backbone
+DINOv2,dinov2,t2_sem_seg,organolabeler,2,orgfm run t2-sem-seg organolabeler --backbone dinov2 --epochs 50 --batch-size 8 --lr 0.0001 --seed 2 --freeze-backbone
+OrgFM-d2,orgfm_d2_lr1e-4_t10_p128_bs128_sqrt_ep25,t2_sem_seg,organolabeler,0,orgfm run t2-sem-seg organolabeler --backbone orgfm_d2_lr1e-4_t10_p128_bs128_sqrt_ep25 --epochs 50 --batch-size 8 --lr 0.0001 --seed 0 --freeze-backbone
+OrgFM-d2,orgfm_d2_lr1e-4_t10_p128_bs128_sqrt_ep25,t2_sem_seg,organolabeler,1,orgfm run t2-sem-seg organolabeler --backbone orgfm_d2_lr1e-4_t10_p128_bs128_sqrt_ep25 --epochs 50 --batch-size 8 --lr 0.0001 --seed 1 --freeze-backbone
+OrgFM-d2,orgfm_d2_lr1e-4_t10_p128_bs128_sqrt_ep25,t2_sem_seg,organolabeler,2,orgfm run t2-sem-seg organolabeler --backbone orgfm_d2_lr1e-4_t10_p128_bs128_sqrt_ep25 --epochs 50 --batch-size 8 --lr 0.0001 --seed 2 --freeze-backbone
+LoRA (D2),dinov2_lora_lr0.0005_s0,t2_sem_seg,organolabeler,0,orgfm run t2-sem-seg organolabeler --backbone dinov2_lora_lr0.0005_s0 --epochs 50 --batch-size 8 --lr 0.0001 --seed 0 --freeze-backbone
+LoRA (D2),dinov2_lora_lr0.0005_s0,t2_sem_seg,organolabeler,1,orgfm run t2-sem-seg organolabeler --backbone dinov2_lora_lr0.0005_s0 --epochs 50 --batch-size 8 --lr 0.0001 --seed 1 --freeze-backbone
+LoRA (D2),dinov2_lora_lr0.0005_s0,t2_sem_seg,organolabeler,2,orgfm run t2-sem-seg organolabeler --backbone dinov2_lora_lr0.0005_s0 --epochs 50 --batch-size 8 --lr 0.0001 --seed 2 --freeze-backbone
+Full-FT (D2),dinov2_fullft_lr1e-05_s0,t2_sem_seg,organolabeler,0,orgfm run t2-sem-seg organolabeler --backbone dinov2_fullft_lr1e-05_s0 --epochs 50 --batch-size 8 --lr 0.0001 --seed 0 --freeze-backbone
+Full-FT (D2),dinov2_fullft_lr1e-05_s0,t2_sem_seg,organolabeler,1,orgfm run t2-sem-seg organolabeler --backbone dinov2_fullft_lr1e-05_s0 --epochs 50 --batch-size 8 --lr 0.0001 --seed 1 --freeze-backbone
+Full-FT (D2),dinov2_fullft_lr1e-05_s0,t2_sem_seg,organolabeler,2,orgfm run t2-sem-seg organolabeler --backbone dinov2_fullft_lr1e-05_s0 --epochs 50 --batch-size 8 --lr 0.0001 --seed 2 --freeze-backbone
+DINOv3,dinov3,t2_sem_seg,organolabeler,0,orgfm run t2-sem-seg organolabeler --backbone dinov3 --epochs 50 --batch-size 8 --lr 0.0001 --seed 0 --freeze-backbone
+DINOv3,dinov3,t2_sem_seg,organolabeler,1,orgfm run t2-sem-seg organolabeler --backbone dinov3 --epochs 50 --batch-size 8 --lr 0.0001 --seed 1 --freeze-backbone
+DINOv3,dinov3,t2_sem_seg,organolabeler,2,orgfm run t2-sem-seg organolabeler --backbone dinov3 --epochs 50 --batch-size 8 --lr 0.0001 --seed 2 --freeze-backbone
+OrgFM-d3,orgfm_d3_lr2e-4_t10_p128_bs512_sqrt_ep25,t2_sem_seg,organolabeler,0,orgfm run t2-sem-seg organolabeler --backbone orgfm_d3_lr2e-4_t10_p128_bs512_sqrt_ep25 --epochs 50 --batch-size 8 --lr 0.0001 --seed 0 --freeze-backbone
+OrgFM-d3,orgfm_d3_lr2e-4_t10_p128_bs512_sqrt_ep25,t2_sem_seg,organolabeler,1,orgfm run t2-sem-seg organolabeler --backbone orgfm_d3_lr2e-4_t10_p128_bs512_sqrt_ep25 --epochs 50 --batch-size 8 --lr 0.0001 --seed 1 --freeze-backbone
+OrgFM-d3,orgfm_d3_lr2e-4_t10_p128_bs512_sqrt_ep25,t2_sem_seg,organolabeler,2,orgfm run t2-sem-seg organolabeler --backbone orgfm_d3_lr2e-4_t10_p128_bs512_sqrt_ep25 --epochs 50 --batch-size 8 --lr 0.0001 --seed 2 --freeze-backbone
+MAE,mae,t2_sem_seg,organolabeler,0,orgfm run t2-sem-seg organolabeler --backbone mae --epochs 50 --batch-size 8 --lr 0.0001 --seed 0 --freeze-backbone
+MAE,mae,t2_sem_seg,organolabeler,1,orgfm run t2-sem-seg organolabeler --backbone mae --epochs 50 --batch-size 8 --lr 0.0001 --seed 1 --freeze-backbone
+MAE,mae,t2_sem_seg,organolabeler,2,orgfm run t2-sem-seg organolabeler --backbone mae --epochs 50 --batch-size 8 --lr 0.0001 --seed 2 --freeze-backbone
+MAE+adapter,mae_adapter_lr1e-4_t10_p128_bs512_sqrt,t2_sem_seg,organolabeler,0,orgfm run t2-sem-seg organolabeler --backbone mae_adapter_lr1e-4_t10_p128_bs512_sqrt --epochs 50 --batch-size 8 --lr 0.0001 --seed 0 --freeze-backbone
+MAE+adapter,mae_adapter_lr1e-4_t10_p128_bs512_sqrt,t2_sem_seg,organolabeler,1,orgfm run t2-sem-seg organolabeler --backbone mae_adapter_lr1e-4_t10_p128_bs512_sqrt --epochs 50 --batch-size 8 --lr 0.0001 --seed 1 --freeze-backbone
+MAE+adapter,mae_adapter_lr1e-4_t10_p128_bs512_sqrt,t2_sem_seg,organolabeler,2,orgfm run t2-sem-seg organolabeler --backbone mae_adapter_lr1e-4_t10_p128_bs512_sqrt --epochs 50 --batch-size 8 --lr 0.0001 --seed 2 --freeze-backbone
+CLIP,clip,t2_sem_seg,organolabeler,0,orgfm run t2-sem-seg organolabeler --backbone clip --epochs 50 --batch-size 8 --lr 0.0001 --seed 0 --freeze-backbone
+CLIP,clip,t2_sem_seg,organolabeler,1,orgfm run t2-sem-seg organolabeler --backbone clip --epochs 50 --batch-size 8 --lr 0.0001 --seed 1 --freeze-backbone
+CLIP,clip,t2_sem_seg,organolabeler,2,orgfm run t2-sem-seg organolabeler --backbone clip --epochs 50 --batch-size 8 --lr 0.0001 --seed 2 --freeze-backbone
+CLIP+adapter,clip_adapter_lr2e-4_t05_p128_bs128_sqrt,t2_sem_seg,organolabeler,0,orgfm run t2-sem-seg organolabeler --backbone clip_adapter_lr2e-4_t05_p128_bs128_sqrt --epochs 50 --batch-size 8 --lr 0.0001 --seed 0 --freeze-backbone
+CLIP+adapter,clip_adapter_lr2e-4_t05_p128_bs128_sqrt,t2_sem_seg,organolabeler,1,orgfm run t2-sem-seg organolabeler --backbone clip_adapter_lr2e-4_t05_p128_bs128_sqrt --epochs 50 --batch-size 8 --lr 0.0001 --seed 1 --freeze-backbone
+CLIP+adapter,clip_adapter_lr2e-4_t05_p128_bs128_sqrt,t2_sem_seg,organolabeler,2,orgfm run t2-sem-seg organolabeler --backbone clip_adapter_lr2e-4_t05_p128_bs128_sqrt --epochs 50 --batch-size 8 --lr 0.0001 --seed 2 --freeze-backbone
+CellPose-SAM,cellpose,t2_sem_seg,organolabeler,0,orgfm run t2-sem-seg organolabeler --backbone cellpose --epochs 50 --batch-size 8 --lr 0.0001 --seed 0 --freeze-backbone
+CellPose-SAM,cellpose,t2_sem_seg,organolabeler,1,orgfm run t2-sem-seg organolabeler --backbone cellpose --epochs 50 --batch-size 8 --lr 0.0001 --seed 1 --freeze-backbone
+CellPose-SAM,cellpose,t2_sem_seg,organolabeler,2,orgfm run t2-sem-seg organolabeler --backbone cellpose --epochs 50 --batch-size 8 --lr 0.0001 --seed 2 --freeze-backbone
+CellPose+adapter,cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt,t2_sem_seg,organolabeler,0,orgfm run t2-sem-seg organolabeler --backbone cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt --epochs 50 --batch-size 8 --lr 0.0001 --seed 0 --freeze-backbone
+CellPose+adapter,cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt,t2_sem_seg,organolabeler,1,orgfm run t2-sem-seg organolabeler --backbone cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt --epochs 50 --batch-size 8 --lr 0.0001 --seed 1 --freeze-backbone
+CellPose+adapter,cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt,t2_sem_seg,organolabeler,2,orgfm run t2-sem-seg organolabeler --backbone cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt --epochs 50 --batch-size 8 --lr 0.0001 --seed 2 --freeze-backbone
+CONCH,conch,t2_sem_seg,organolabeler,0,orgfm run t2-sem-seg organolabeler --backbone conch --epochs 50 --batch-size 8 --lr 0.0001 --seed 0 --freeze-backbone
+CONCH,conch,t2_sem_seg,organolabeler,1,orgfm run t2-sem-seg organolabeler --backbone conch --epochs 50 --batch-size 8 --lr 0.0001 --seed 1 --freeze-backbone
+CONCH,conch,t2_sem_seg,organolabeler,2,orgfm run t2-sem-seg organolabeler --backbone conch --epochs 50 --batch-size 8 --lr 0.0001 --seed 2 --freeze-backbone
+Virchow2,virchow,t2_sem_seg,organolabeler,0,orgfm run t2-sem-seg organolabeler --backbone virchow --epochs 50 --batch-size 8 --lr 0.0001 --seed 0 --freeze-backbone
+Virchow2,virchow,t2_sem_seg,organolabeler,1,orgfm run t2-sem-seg organolabeler --backbone virchow --epochs 50 --batch-size 8 --lr 0.0001 --seed 1 --freeze-backbone
+Virchow2,virchow,t2_sem_seg,organolabeler,2,orgfm run t2-sem-seg organolabeler --backbone virchow --epochs 50 --batch-size 8 --lr 0.0001 --seed 2 --freeze-backbone
+BiomedCLIP,biomedclip,t2_sem_seg,organolabeler,0,orgfm run t2-sem-seg organolabeler --backbone biomedclip --epochs 50 --batch-size 8 --lr 0.0001 --seed 0 --freeze-backbone
+BiomedCLIP,biomedclip,t2_sem_seg,organolabeler,1,orgfm run t2-sem-seg organolabeler --backbone biomedclip --epochs 50 --batch-size 8 --lr 0.0001 --seed 1 --freeze-backbone
+BiomedCLIP,biomedclip,t2_sem_seg,organolabeler,2,orgfm run t2-sem-seg organolabeler --backbone biomedclip --epochs 50 --batch-size 8 --lr 0.0001 --seed 2 --freeze-backbone
+ResNet-50,resnet50,t2_sem_seg,organolabeler,0,orgfm run t2-sem-seg organolabeler --backbone resnet50 --epochs 50 --batch-size 8 --lr 0.0001 --seed 0 --freeze-backbone
+ResNet-50,resnet50,t2_sem_seg,organolabeler,1,orgfm run t2-sem-seg organolabeler --backbone resnet50 --epochs 50 --batch-size 8 --lr 0.0001 --seed 1 --freeze-backbone
+ResNet-50,resnet50,t2_sem_seg,organolabeler,2,orgfm run t2-sem-seg organolabeler --backbone resnet50 --epochs 50 --batch-size 8 --lr 0.0001 --seed 2 --freeze-backbone
+ConvNeXt V2,convnextv2_base,t2_sem_seg,organolabeler,0,orgfm run t2-sem-seg organolabeler --backbone convnextv2_base --epochs 50 --batch-size 8 --lr 0.0001 --seed 0 --freeze-backbone
+ConvNeXt V2,convnextv2_base,t2_sem_seg,organolabeler,1,orgfm run t2-sem-seg organolabeler --backbone convnextv2_base --epochs 50 --batch-size 8 --lr 0.0001 --seed 1 --freeze-backbone
+ConvNeXt V2,convnextv2_base,t2_sem_seg,organolabeler,2,orgfm run t2-sem-seg organolabeler --backbone convnextv2_base --epochs 50 --batch-size 8 --lr 0.0001 --seed 2 --freeze-backbone
+scratch-DINOv2,scratch_dinov2,t2_sem_seg,organolabeler,0,orgfm run t2-sem-seg organolabeler --backbone scratch_dinov2 --epochs 50 --batch-size 8 --lr 0.0001 --seed 0 --freeze-backbone
+scratch-DINOv2,scratch_dinov2,t2_sem_seg,organolabeler,1,orgfm run t2-sem-seg organolabeler --backbone scratch_dinov2 --epochs 50 --batch-size 8 --lr 0.0001 --seed 1 --freeze-backbone
+scratch-DINOv2,scratch_dinov2,t2_sem_seg,organolabeler,2,orgfm run t2-sem-seg organolabeler --backbone scratch_dinov2 --epochs 50 --batch-size 8 --lr 0.0001 --seed 2 --freeze-backbone
+scratch-DINOv3,scratch_dinov3,t2_sem_seg,organolabeler,0,orgfm run t2-sem-seg organolabeler --backbone scratch_dinov3 --epochs 50 --batch-size 8 --lr 0.0001 --seed 0 --freeze-backbone
+scratch-DINOv3,scratch_dinov3,t2_sem_seg,organolabeler,1,orgfm run t2-sem-seg organolabeler --backbone scratch_dinov3 --epochs 50 --batch-size 8 --lr 0.0001 --seed 1 --freeze-backbone
+scratch-DINOv3,scratch_dinov3,t2_sem_seg,organolabeler,2,orgfm run t2-sem-seg organolabeler --backbone scratch_dinov3 --epochs 50 --batch-size 8 --lr 0.0001 --seed 2 --freeze-backbone
+DINOv2,dinov2,t3_class,afting,0,orgfm run t3-linear afting --backbone dinov2 --label-pct 100 --seed 0 --head linear
+OrgFM-d2,orgfm_d2_lr1e-4_t10_p128_bs128_sqrt_ep25,t3_class,afting,0,orgfm run t3-linear afting --backbone orgfm_d2_lr1e-4_t10_p128_bs128_sqrt_ep25 --label-pct 100 --seed 0 --head linear
+LoRA (D2),dinov2_lora_lr0.0005_s0,t3_class,afting,0,orgfm run t3-linear afting --backbone dinov2_lora_lr0.0005_s0 --label-pct 100 --seed 0 --head linear
+Full-FT (D2),dinov2_fullft_lr1e-05_s0,t3_class,afting,0,orgfm run t3-linear afting --backbone dinov2_fullft_lr1e-05_s0 --label-pct 100 --seed 0 --head linear
+DINOv3,dinov3,t3_class,afting,0,orgfm run t3-linear afting --backbone dinov3 --label-pct 100 --seed 0 --head linear
+OrgFM-d3,orgfm_d3_lr2e-4_t10_p128_bs512_sqrt_ep25,t3_class,afting,0,orgfm run t3-linear afting --backbone orgfm_d3_lr2e-4_t10_p128_bs512_sqrt_ep25 --label-pct 100 --seed 0 --head linear
+MAE,mae,t3_class,afting,0,orgfm run t3-linear afting --backbone mae --label-pct 100 --seed 0 --head linear
+MAE+adapter,mae_adapter_lr1e-4_t10_p128_bs512_sqrt,t3_class,afting,0,orgfm run t3-linear afting --backbone mae_adapter_lr1e-4_t10_p128_bs512_sqrt --label-pct 100 --seed 0 --head linear
+CLIP,clip,t3_class,afting,0,orgfm run t3-linear afting --backbone clip --label-pct 100 --seed 0 --head linear
+CLIP+adapter,clip_adapter_lr2e-4_t05_p128_bs128_sqrt,t3_class,afting,0,orgfm run t3-linear afting --backbone clip_adapter_lr2e-4_t05_p128_bs128_sqrt --label-pct 100 --seed 0 --head linear
+CellPose-SAM,cellpose,t3_class,afting,0,orgfm run t3-linear afting --backbone cellpose --label-pct 100 --seed 0 --head linear
+CellPose+adapter,cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt,t3_class,afting,0,orgfm run t3-linear afting --backbone cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt --label-pct 100 --seed 0 --head linear
+CONCH,conch,t3_class,afting,0,orgfm run t3-linear afting --backbone conch --label-pct 100 --seed 0 --head linear
+Virchow2,virchow,t3_class,afting,0,orgfm run t3-linear afting --backbone virchow --label-pct 100 --seed 0 --head linear
+BiomedCLIP,biomedclip,t3_class,afting,0,orgfm run t3-linear afting --backbone biomedclip --label-pct 100 --seed 0 --head linear
+ResNet-50,resnet50,t3_class,afting,0,orgfm run t3-linear afting --backbone resnet50 --label-pct 100 --seed 0 --head linear
+ConvNeXt V2,convnextv2_base,t3_class,afting,0,orgfm run t3-linear afting --backbone convnextv2_base --label-pct 100 --seed 0 --head linear
+scratch-DINOv2,scratch_dinov2,t3_class,afting,0,orgfm run t3-linear afting --backbone scratch_dinov2 --label-pct 100 --seed 0 --head linear
+scratch-DINOv3,scratch_dinov3,t3_class,afting,0,orgfm run t3-linear afting --backbone scratch_dinov3 --label-pct 100 --seed 0 --head linear
+DINOv2,dinov2,t3_class,tellu,0,orgfm run t3-linear tellu --backbone dinov2 --label-pct 100 --seed 0 --head linear
+OrgFM-d2,orgfm_d2_lr1e-4_t10_p128_bs128_sqrt_ep25,t3_class,tellu,0,orgfm run t3-linear tellu --backbone orgfm_d2_lr1e-4_t10_p128_bs128_sqrt_ep25 --label-pct 100 --seed 0 --head linear
+LoRA (D2),dinov2_lora_lr0.0005_s0,t3_class,tellu,0,orgfm run t3-linear tellu --backbone dinov2_lora_lr0.0005_s0 --label-pct 100 --seed 0 --head linear
+Full-FT (D2),dinov2_fullft_lr1e-05_s0,t3_class,tellu,0,orgfm run t3-linear tellu --backbone dinov2_fullft_lr1e-05_s0 --label-pct 100 --seed 0 --head linear
+DINOv3,dinov3,t3_class,tellu,0,orgfm run t3-linear tellu --backbone dinov3 --label-pct 100 --seed 0 --head linear
+OrgFM-d3,orgfm_d3_lr2e-4_t10_p128_bs512_sqrt_ep25,t3_class,tellu,0,orgfm run t3-linear tellu --backbone orgfm_d3_lr2e-4_t10_p128_bs512_sqrt_ep25 --label-pct 100 --seed 0 --head linear
+MAE,mae,t3_class,tellu,0,orgfm run t3-linear tellu --backbone mae --label-pct 100 --seed 0 --head linear
+MAE+adapter,mae_adapter_lr1e-4_t10_p128_bs512_sqrt,t3_class,tellu,0,orgfm run t3-linear tellu --backbone mae_adapter_lr1e-4_t10_p128_bs512_sqrt --label-pct 100 --seed 0 --head linear
+CLIP,clip,t3_class,tellu,0,orgfm run t3-linear tellu --backbone clip --label-pct 100 --seed 0 --head linear
+CLIP+adapter,clip_adapter_lr2e-4_t05_p128_bs128_sqrt,t3_class,tellu,0,orgfm run t3-linear tellu --backbone clip_adapter_lr2e-4_t05_p128_bs128_sqrt --label-pct 100 --seed 0 --head linear
+CellPose-SAM,cellpose,t3_class,tellu,0,orgfm run t3-linear tellu --backbone cellpose --label-pct 100 --seed 0 --head linear
+CellPose+adapter,cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt,t3_class,tellu,0,orgfm run t3-linear tellu --backbone cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt --label-pct 100 --seed 0 --head linear
+CONCH,conch,t3_class,tellu,0,orgfm run t3-linear tellu --backbone conch --label-pct 100 --seed 0 --head linear
+Virchow2,virchow,t3_class,tellu,0,orgfm run t3-linear tellu --backbone virchow --label-pct 100 --seed 0 --head linear
+BiomedCLIP,biomedclip,t3_class,tellu,0,orgfm run t3-linear tellu --backbone biomedclip --label-pct 100 --seed 0 --head linear
+ResNet-50,resnet50,t3_class,tellu,0,orgfm run t3-linear tellu --backbone resnet50 --label-pct 100 --seed 0 --head linear
+ConvNeXt V2,convnextv2_base,t3_class,tellu,0,orgfm run t3-linear tellu --backbone convnextv2_base --label-pct 100 --seed 0 --head linear
+scratch-DINOv2,scratch_dinov2,t3_class,tellu,0,orgfm run t3-linear tellu --backbone scratch_dinov2 --label-pct 100 --seed 0 --head linear
+scratch-DINOv3,scratch_dinov3,t3_class,tellu,0,orgfm run t3-linear tellu --backbone scratch_dinov3 --label-pct 100 --seed 0 --head linear
+DINOv2,dinov2,t3_class,opara,0,orgfm run t3-linear opara --backbone dinov2 --label-pct 100 --seed 0 --head linear
+OrgFM-d2,orgfm_d2_lr1e-4_t10_p128_bs128_sqrt_ep25,t3_class,opara,0,orgfm run t3-linear opara --backbone orgfm_d2_lr1e-4_t10_p128_bs128_sqrt_ep25 --label-pct 100 --seed 0 --head linear
+LoRA (D2),dinov2_lora_lr0.0005_s0,t3_class,opara,0,orgfm run t3-linear opara --backbone dinov2_lora_lr0.0005_s0 --label-pct 100 --seed 0 --head linear
+Full-FT (D2),dinov2_fullft_lr1e-05_s0,t3_class,opara,0,orgfm run t3-linear opara --backbone dinov2_fullft_lr1e-05_s0 --label-pct 100 --seed 0 --head linear
+DINOv3,dinov3,t3_class,opara,0,orgfm run t3-linear opara --backbone dinov3 --label-pct 100 --seed 0 --head linear
+OrgFM-d3,orgfm_d3_lr2e-4_t10_p128_bs512_sqrt_ep25,t3_class,opara,0,orgfm run t3-linear opara --backbone orgfm_d3_lr2e-4_t10_p128_bs512_sqrt_ep25 --label-pct 100 --seed 0 --head linear
+MAE,mae,t3_class,opara,0,orgfm run t3-linear opara --backbone mae --label-pct 100 --seed 0 --head linear
+MAE+adapter,mae_adapter_lr1e-4_t10_p128_bs512_sqrt,t3_class,opara,0,orgfm run t3-linear opara --backbone mae_adapter_lr1e-4_t10_p128_bs512_sqrt --label-pct 100 --seed 0 --head linear
+CLIP,clip,t3_class,opara,0,orgfm run t3-linear opara --backbone clip --label-pct 100 --seed 0 --head linear
+CLIP+adapter,clip_adapter_lr2e-4_t05_p128_bs128_sqrt,t3_class,opara,0,orgfm run t3-linear opara --backbone clip_adapter_lr2e-4_t05_p128_bs128_sqrt --label-pct 100 --seed 0 --head linear
+CellPose-SAM,cellpose,t3_class,opara,0,orgfm run t3-linear opara --backbone cellpose --label-pct 100 --seed 0 --head linear
+CellPose+adapter,cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt,t3_class,opara,0,orgfm run t3-linear opara --backbone cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt --label-pct 100 --seed 0 --head linear
+CONCH,conch,t3_class,opara,0,
+Virchow2,virchow,t3_class,opara,0,orgfm run t3-linear opara --backbone virchow --label-pct 100 --seed 0 --head linear
+BiomedCLIP,biomedclip,t3_class,opara,0,orgfm run t3-linear opara --backbone biomedclip --label-pct 100 --seed 0 --head linear
+ResNet-50,resnet50,t3_class,opara,0,orgfm run t3-linear opara --backbone resnet50 --label-pct 100 --seed 0 --head linear
+ConvNeXt V2,convnextv2_base,t3_class,opara,0,orgfm run t3-linear opara --backbone convnextv2_base --label-pct 100 --seed 0 --head linear
+scratch-DINOv2,scratch_dinov2,t3_class,opara,0,orgfm run t3-linear opara --backbone scratch_dinov2 --label-pct 100 --seed 0 --head linear
+scratch-DINOv3,scratch_dinov3,t3_class,opara,0,orgfm run t3-linear opara --backbone scratch_dinov3 --label-pct 100 --seed 0 --head linear
+DINOv2,dinov2,t3_class,organoid_classifier,0,orgfm run t3-linear organoid_classifier --backbone dinov2 --label-pct 100 --seed 0 --head linear
+OrgFM-d2,orgfm_d2_lr1e-4_t10_p128_bs128_sqrt_ep25,t3_class,organoid_classifier,0,orgfm run t3-linear organoid_classifier --backbone orgfm_d2_lr1e-4_t10_p128_bs128_sqrt_ep25 --label-pct 100 --seed 0 --head linear
+LoRA (D2),dinov2_lora_lr0.0005_s0,t3_class,organoid_classifier,0,orgfm run t3-linear organoid_classifier --backbone dinov2_lora_lr0.0005_s0 --label-pct 100 --seed 0 --head linear
+Full-FT (D2),dinov2_fullft_lr1e-05_s0,t3_class,organoid_classifier,0,orgfm run t3-linear organoid_classifier --backbone dinov2_fullft_lr1e-05_s0 --label-pct 100 --seed 0 --head linear
+DINOv3,dinov3,t3_class,organoid_classifier,0,orgfm run t3-linear organoid_classifier --backbone dinov3 --label-pct 100 --seed 0 --head linear
+OrgFM-d3,orgfm_d3_lr2e-4_t10_p128_bs512_sqrt_ep25,t3_class,organoid_classifier,0,orgfm run t3-linear organoid_classifier --backbone orgfm_d3_lr2e-4_t10_p128_bs512_sqrt_ep25 --label-pct 100 --seed 0 --head linear
+MAE,mae,t3_class,organoid_classifier,0,orgfm run t3-linear organoid_classifier --backbone mae --label-pct 100 --seed 0 --head linear
+MAE+adapter,mae_adapter_lr1e-4_t10_p128_bs512_sqrt,t3_class,organoid_classifier,0,orgfm run t3-linear organoid_classifier --backbone mae_adapter_lr1e-4_t10_p128_bs512_sqrt --label-pct 100 --seed 0 --head linear
+CLIP,clip,t3_class,organoid_classifier,0,orgfm run t3-linear organoid_classifier --backbone clip --label-pct 100 --seed 0 --head linear
+CLIP+adapter,clip_adapter_lr2e-4_t05_p128_bs128_sqrt,t3_class,organoid_classifier,0,orgfm run t3-linear organoid_classifier --backbone clip_adapter_lr2e-4_t05_p128_bs128_sqrt --label-pct 100 --seed 0 --head linear
+CellPose-SAM,cellpose,t3_class,organoid_classifier,0,orgfm run t3-linear organoid_classifier --backbone cellpose --label-pct 100 --seed 0 --head linear
+CellPose+adapter,cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt,t3_class,organoid_classifier,0,orgfm run t3-linear organoid_classifier --backbone cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt --label-pct 100 --seed 0 --head linear
+CONCH,conch,t3_class,organoid_classifier,0,
+Virchow2,virchow,t3_class,organoid_classifier,0,orgfm run t3-linear organoid_classifier --backbone virchow --label-pct 100 --seed 0 --head linear
+BiomedCLIP,biomedclip,t3_class,organoid_classifier,0,orgfm run t3-linear organoid_classifier --backbone biomedclip --label-pct 100 --seed 0 --head linear
+ResNet-50,resnet50,t3_class,organoid_classifier,0,orgfm run t3-linear organoid_classifier --backbone resnet50 --label-pct 100 --seed 0 --head linear
+ConvNeXt V2,convnextv2_base,t3_class,organoid_classifier,0,orgfm run t3-linear organoid_classifier --backbone convnextv2_base --label-pct 100 --seed 0 --head linear
+scratch-DINOv2,scratch_dinov2,t3_class,organoid_classifier,0,orgfm run t3-linear organoid_classifier --backbone scratch_dinov2 --label-pct 100 --seed 0 --head linear
+scratch-DINOv3,scratch_dinov3,t3_class,organoid_classifier,0,orgfm run t3-linear organoid_classifier --backbone scratch_dinov3 --label-pct 100 --seed 0 --head linear
+DINOv2,dinov2,t4,afting,0,python scripts/train_temporal_allwindow.py --backbone dinov2 --seed 0 --epochs 10 --batch-size 64 --lr 0.0005 --target morph_classes --val-split balanced --n-layers 1 --d-model 64 --n-heads 2 --dropout 0.3 --ablation b2_patchstats
+DINOv2,dinov2,t4,afting,1,python scripts/train_temporal_allwindow.py --backbone dinov2 --seed 1 --epochs 10 --batch-size 64 --lr 0.0005 --target morph_classes --val-split balanced --n-layers 1 --d-model 64 --n-heads 2 --dropout 0.3 --ablation b2_patchstats
+DINOv2,dinov2,t4,afting,2,python scripts/train_temporal_allwindow.py --backbone dinov2 --seed 2 --epochs 10 --batch-size 64 --lr 0.0005 --target morph_classes --val-split balanced --n-layers 1 --d-model 64 --n-heads 2 --dropout 0.3 --ablation b2_patchstats
+OrgFM-d2,orgfm_d2_lr1e-4_t10_p128_bs128_sqrt_ep25,t4,afting,0,python scripts/train_temporal_allwindow.py --backbone orgfm_d2_lr1e-4_t10_p128_bs128_sqrt_ep25 --seed 0 --epochs 10 --batch-size 64 --lr 0.0005 --target morph_classes --val-split balanced --n-layers 1 --d-model 64 --n-heads 2 --dropout 0.3 --ablation b2_patchstats
+OrgFM-d2,orgfm_d2_lr1e-4_t10_p128_bs128_sqrt_ep25,t4,afting,1,python scripts/train_temporal_allwindow.py --backbone orgfm_d2_lr1e-4_t10_p128_bs128_sqrt_ep25 --seed 1 --epochs 10 --batch-size 64 --lr 0.0005 --target morph_classes --val-split balanced --n-layers 1 --d-model 64 --n-heads 2 --dropout 0.3 --ablation b2_patchstats
+OrgFM-d2,orgfm_d2_lr1e-4_t10_p128_bs128_sqrt_ep25,t4,afting,2,python scripts/train_temporal_allwindow.py --backbone orgfm_d2_lr1e-4_t10_p128_bs128_sqrt_ep25 --seed 2 --epochs 10 --batch-size 64 --lr 0.0005 --target morph_classes --val-split balanced --n-layers 1 --d-model 64 --n-heads 2 --dropout 0.3 --ablation b2_patchstats
+LoRA (D2),dinov2_lora_lr0.0005_s0,t4,afting,0,python scripts/train_temporal_allwindow.py --backbone dinov2_lora_lr0.0005_s0 --seed 0 --epochs 10 --batch-size 64 --lr 0.0005 --target morph_classes --val-split balanced --n-layers 1 --d-model 64 --n-heads 2 --dropout 0.3 --ablation b2_patchstats
+LoRA (D2),dinov2_lora_lr0.0005_s0,t4,afting,1,python scripts/train_temporal_allwindow.py --backbone dinov2_lora_lr0.0005_s0 --seed 1 --epochs 10 --batch-size 64 --lr 0.0005 --target morph_classes --val-split balanced --n-layers 1 --d-model 64 --n-heads 2 --dropout 0.3 --ablation b2_patchstats
+LoRA (D2),dinov2_lora_lr0.0005_s0,t4,afting,2,python scripts/train_temporal_allwindow.py --backbone dinov2_lora_lr0.0005_s0 --seed 2 --epochs 10 --batch-size 64 --lr 0.0005 --target morph_classes --val-split balanced --n-layers 1 --d-model 64 --n-heads 2 --dropout 0.3 --ablation b2_patchstats
+Full-FT (D2),dinov2_fullft_lr1e-05_s0,t4,afting,0,python scripts/train_temporal_allwindow.py --backbone dinov2_fullft_lr1e-05_s0 --seed 0 --epochs 10 --batch-size 64 --lr 0.0005 --target morph_classes --val-split balanced --n-layers 1 --d-model 64 --n-heads 2 --dropout 0.3 --ablation b2_patchstats
+Full-FT (D2),dinov2_fullft_lr1e-05_s0,t4,afting,1,python scripts/train_temporal_allwindow.py --backbone dinov2_fullft_lr1e-05_s0 --seed 1 --epochs 10 --batch-size 64 --lr 0.0005 --target morph_classes --val-split balanced --n-layers 1 --d-model 64 --n-heads 2 --dropout 0.3 --ablation b2_patchstats
+Full-FT (D2),dinov2_fullft_lr1e-05_s0,t4,afting,2,python scripts/train_temporal_allwindow.py --backbone dinov2_fullft_lr1e-05_s0 --seed 2 --epochs 10 --batch-size 64 --lr 0.0005 --target morph_classes --val-split balanced --n-layers 1 --d-model 64 --n-heads 2 --dropout 0.3 --ablation b2_patchstats
+DINOv3,dinov3,t4,afting,0,python scripts/train_temporal_allwindow.py --backbone dinov3 --seed 0 --epochs 10 --batch-size 64 --lr 0.0005 --target morph_classes --val-split balanced --n-layers 1 --d-model 64 --n-heads 2 --dropout 0.3 --ablation b2_patchstats
+DINOv3,dinov3,t4,afting,1,python scripts/train_temporal_allwindow.py --backbone dinov3 --seed 1 --epochs 10 --batch-size 64 --lr 0.0005 --target morph_classes --val-split balanced --n-layers 1 --d-model 64 --n-heads 2 --dropout 0.3 --ablation b2_patchstats
+DINOv3,dinov3,t4,afting,2,python scripts/train_temporal_allwindow.py --backbone dinov3 --seed 2 --epochs 10 --batch-size 64 --lr 0.0005 --target morph_classes --val-split balanced --n-layers 1 --d-model 64 --n-heads 2 --dropout 0.3 --ablation b2_patchstats
+OrgFM-d3,orgfm_d3_lr2e-4_t10_p128_bs512_sqrt_ep25,t4,afting,0,python scripts/train_temporal_allwindow.py --backbone orgfm_d3_lr2e-4_t10_p128_bs512_sqrt_ep25 --seed 0 --epochs 10 --batch-size 64 --lr 0.0005 --target morph_classes --val-split balanced --n-layers 1 --d-model 64 --n-heads 2 --dropout 0.3 --ablation b2_patchstats
+OrgFM-d3,orgfm_d3_lr2e-4_t10_p128_bs512_sqrt_ep25,t4,afting,1,python scripts/train_temporal_allwindow.py --backbone orgfm_d3_lr2e-4_t10_p128_bs512_sqrt_ep25 --seed 1 --epochs 10 --batch-size 64 --lr 0.0005 --target morph_classes --val-split balanced --n-layers 1 --d-model 64 --n-heads 2 --dropout 0.3 --ablation b2_patchstats
+OrgFM-d3,orgfm_d3_lr2e-4_t10_p128_bs512_sqrt_ep25,t4,afting,2,python scripts/train_temporal_allwindow.py --backbone orgfm_d3_lr2e-4_t10_p128_bs512_sqrt_ep25 --seed 2 --epochs 10 --batch-size 64 --lr 0.0005 --target morph_classes --val-split balanced --n-layers 1 --d-model 64 --n-heads 2 --dropout 0.3 --ablation b2_patchstats
+MAE,mae,t4,afting,0,python scripts/train_temporal_allwindow.py --backbone mae --seed 0 --epochs 10 --batch-size 64 --lr 0.0005 --target morph_classes --val-split balanced --n-layers 1 --d-model 64 --n-heads 2 --dropout 0.3 --ablation b2_patchstats
+MAE,mae,t4,afting,1,python scripts/train_temporal_allwindow.py --backbone mae --seed 1 --epochs 10 --batch-size 64 --lr 0.0005 --target morph_classes --val-split balanced --n-layers 1 --d-model 64 --n-heads 2 --dropout 0.3 --ablation b2_patchstats
+MAE,mae,t4,afting,2,python scripts/train_temporal_allwindow.py --backbone mae --seed 2 --epochs 10 --batch-size 64 --lr 0.0005 --target morph_classes --val-split balanced --n-layers 1 --d-model 64 --n-heads 2 --dropout 0.3 --ablation b2_patchstats
+MAE+adapter,mae_adapter_lr1e-4_t10_p128_bs512_sqrt,t4,afting,0,python scripts/train_temporal_allwindow.py --backbone mae_adapter_lr1e-4_t10_p128_bs512_sqrt --seed 0 --epochs 10 --batch-size 64 --lr 0.0005 --target morph_classes --val-split balanced --n-layers 1 --d-model 64 --n-heads 2 --dropout 0.3 --ablation b2_patchstats
+MAE+adapter,mae_adapter_lr1e-4_t10_p128_bs512_sqrt,t4,afting,1,python scripts/train_temporal_allwindow.py --backbone mae_adapter_lr1e-4_t10_p128_bs512_sqrt --seed 1 --epochs 10 --batch-size 64 --lr 0.0005 --target morph_classes --val-split balanced --n-layers 1 --d-model 64 --n-heads 2 --dropout 0.3 --ablation b2_patchstats
+MAE+adapter,mae_adapter_lr1e-4_t10_p128_bs512_sqrt,t4,afting,2,python scripts/train_temporal_allwindow.py --backbone mae_adapter_lr1e-4_t10_p128_bs512_sqrt --seed 2 --epochs 10 --batch-size 64 --lr 0.0005 --target morph_classes --val-split balanced --n-layers 1 --d-model 64 --n-heads 2 --dropout 0.3 --ablation b2_patchstats
+CLIP,clip,t4,afting,0,python scripts/train_temporal_allwindow.py --backbone clip --seed 0 --epochs 10 --batch-size 64 --lr 0.0005 --target morph_classes --val-split balanced --n-layers 1 --d-model 64 --n-heads 2 --dropout 0.3 --ablation b2_patchstats
+CLIP,clip,t4,afting,1,python scripts/train_temporal_allwindow.py --backbone clip --seed 1 --epochs 10 --batch-size 64 --lr 0.0005 --target morph_classes --val-split balanced --n-layers 1 --d-model 64 --n-heads 2 --dropout 0.3 --ablation b2_patchstats
+CLIP,clip,t4,afting,2,python scripts/train_temporal_allwindow.py --backbone clip --seed 2 --epochs 10 --batch-size 64 --lr 0.0005 --target morph_classes --val-split balanced --n-layers 1 --d-model 64 --n-heads 2 --dropout 0.3 --ablation b2_patchstats
+CLIP+adapter,clip_adapter_lr2e-4_t05_p128_bs128_sqrt,t4,afting,0,python scripts/train_temporal_allwindow.py --backbone clip_adapter_lr2e-4_t05_p128_bs128_sqrt --seed 0 --epochs 10 --batch-size 64 --lr 0.0005 --target morph_classes --val-split balanced --n-layers 1 --d-model 64 --n-heads 2 --dropout 0.3 --ablation b2_patchstats
+CLIP+adapter,clip_adapter_lr2e-4_t05_p128_bs128_sqrt,t4,afting,1,python scripts/train_temporal_allwindow.py --backbone clip_adapter_lr2e-4_t05_p128_bs128_sqrt --seed 1 --epochs 10 --batch-size 64 --lr 0.0005 --target morph_classes --val-split balanced --n-layers 1 --d-model 64 --n-heads 2 --dropout 0.3 --ablation b2_patchstats
+CLIP+adapter,clip_adapter_lr2e-4_t05_p128_bs128_sqrt,t4,afting,2,python scripts/train_temporal_allwindow.py --backbone clip_adapter_lr2e-4_t05_p128_bs128_sqrt --seed 2 --epochs 10 --batch-size 64 --lr 0.0005 --target morph_classes --val-split balanced --n-layers 1 --d-model 64 --n-heads 2 --dropout 0.3 --ablation b2_patchstats
+CellPose-SAM,cellpose,t4,afting,0,python scripts/train_temporal_allwindow.py --backbone cellpose --seed 0 --epochs 10 --batch-size 64 --lr 0.0005 --target morph_classes --val-split balanced --n-layers 1 --d-model 64 --n-heads 2 --dropout 0.3 --ablation b2_patchstats
+CellPose-SAM,cellpose,t4,afting,1,python scripts/train_temporal_allwindow.py --backbone cellpose --seed 1 --epochs 10 --batch-size 64 --lr 0.0005 --target morph_classes --val-split balanced --n-layers 1 --d-model 64 --n-heads 2 --dropout 0.3 --ablation b2_patchstats
+CellPose-SAM,cellpose,t4,afting,2,python scripts/train_temporal_allwindow.py --backbone cellpose --seed 2 --epochs 10 --batch-size 64 --lr 0.0005 --target morph_classes --val-split balanced --n-layers 1 --d-model 64 --n-heads 2 --dropout 0.3 --ablation b2_patchstats
+CellPose+adapter,cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt,t4,afting,0,python scripts/train_temporal_allwindow.py --backbone cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt --seed 0 --epochs 10 --batch-size 64 --lr 0.0005 --target morph_classes --val-split balanced --n-layers 1 --d-model 64 --n-heads 2 --dropout 0.3 --ablation b2_patchstats
+CellPose+adapter,cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt,t4,afting,1,python scripts/train_temporal_allwindow.py --backbone cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt --seed 1 --epochs 10 --batch-size 64 --lr 0.0005 --target morph_classes --val-split balanced --n-layers 1 --d-model 64 --n-heads 2 --dropout 0.3 --ablation b2_patchstats
+CellPose+adapter,cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt,t4,afting,2,python scripts/train_temporal_allwindow.py --backbone cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt --seed 2 --epochs 10 --batch-size 64 --lr 0.0005 --target morph_classes --val-split balanced --n-layers 1 --d-model 64 --n-heads 2 --dropout 0.3 --ablation b2_patchstats
+CONCH,conch,t4,afting,0,python scripts/train_temporal_allwindow.py --backbone conch --seed 0 --epochs 10 --batch-size 64 --lr 0.0005 --target morph_classes --val-split balanced --n-layers 1 --d-model 64 --n-heads 2 --dropout 0.3 --ablation b2_patchstats
+CONCH,conch,t4,afting,1,python scripts/train_temporal_allwindow.py --backbone conch --seed 1 --epochs 10 --batch-size 64 --lr 0.0005 --target morph_classes --val-split balanced --n-layers 1 --d-model 64 --n-heads 2 --dropout 0.3 --ablation b2_patchstats
+CONCH,conch,t4,afting,2,python scripts/train_temporal_allwindow.py --backbone conch --seed 2 --epochs 10 --batch-size 64 --lr 0.0005 --target morph_classes --val-split balanced --n-layers 1 --d-model 64 --n-heads 2 --dropout 0.3 --ablation b2_patchstats
+Virchow2,virchow,t4,afting,0,python scripts/train_temporal_allwindow.py --backbone virchow --seed 0 --epochs 10 --batch-size 64 --lr 0.0005 --target morph_classes --val-split balanced --n-layers 1 --d-model 64 --n-heads 2 --dropout 0.3 --ablation b2_patchstats
+Virchow2,virchow,t4,afting,1,python scripts/train_temporal_allwindow.py --backbone virchow --seed 1 --epochs 10 --batch-size 64 --lr 0.0005 --target morph_classes --val-split balanced --n-layers 1 --d-model 64 --n-heads 2 --dropout 0.3 --ablation b2_patchstats
+Virchow2,virchow,t4,afting,2,python scripts/train_temporal_allwindow.py --backbone virchow --seed 2 --epochs 10 --batch-size 64 --lr 0.0005 --target morph_classes --val-split balanced --n-layers 1 --d-model 64 --n-heads 2 --dropout 0.3 --ablation b2_patchstats
+BiomedCLIP,biomedclip,t4,afting,0,python scripts/train_temporal_allwindow.py --backbone biomedclip --seed 0 --epochs 10 --batch-size 64 --lr 0.0005 --target morph_classes --val-split balanced --n-layers 1 --d-model 64 --n-heads 2 --dropout 0.3 --ablation b2_patchstats
+BiomedCLIP,biomedclip,t4,afting,1,python scripts/train_temporal_allwindow.py --backbone biomedclip --seed 1 --epochs 10 --batch-size 64 --lr 0.0005 --target morph_classes --val-split balanced --n-layers 1 --d-model 64 --n-heads 2 --dropout 0.3 --ablation b2_patchstats
+BiomedCLIP,biomedclip,t4,afting,2,python scripts/train_temporal_allwindow.py --backbone biomedclip --seed 2 --epochs 10 --batch-size 64 --lr 0.0005 --target morph_classes --val-split balanced --n-layers 1 --d-model 64 --n-heads 2 --dropout 0.3 --ablation b2_patchstats
+ResNet-50,resnet50,t4,afting,0,python scripts/train_temporal_allwindow.py --backbone resnet50 --seed 0 --epochs 10 --batch-size 64 --lr 0.0005 --target morph_classes --val-split balanced --n-layers 1 --d-model 64 --n-heads 2 --dropout 0.3 --ablation b2_patchstats
+ResNet-50,resnet50,t4,afting,1,python scripts/train_temporal_allwindow.py --backbone resnet50 --seed 1 --epochs 10 --batch-size 64 --lr 0.0005 --target morph_classes --val-split balanced --n-layers 1 --d-model 64 --n-heads 2 --dropout 0.3 --ablation b2_patchstats
+ResNet-50,resnet50,t4,afting,2,python scripts/train_temporal_allwindow.py --backbone resnet50 --seed 2 --epochs 10 --batch-size 64 --lr 0.0005 --target morph_classes --val-split balanced --n-layers 1 --d-model 64 --n-heads 2 --dropout 0.3 --ablation b2_patchstats
+ConvNeXt V2,convnextv2_base,t4,afting,0,python scripts/train_temporal_allwindow.py --backbone convnextv2_base --seed 0 --epochs 10 --batch-size 64 --lr 0.0005 --target morph_classes --val-split balanced --n-layers 1 --d-model 64 --n-heads 2 --dropout 0.3 --ablation b2_patchstats
+ConvNeXt V2,convnextv2_base,t4,afting,1,python scripts/train_temporal_allwindow.py --backbone convnextv2_base --seed 1 --epochs 10 --batch-size 64 --lr 0.0005 --target morph_classes --val-split balanced --n-layers 1 --d-model 64 --n-heads 2 --dropout 0.3 --ablation b2_patchstats
+ConvNeXt V2,convnextv2_base,t4,afting,2,python scripts/train_temporal_allwindow.py --backbone convnextv2_base --seed 2 --epochs 10 --batch-size 64 --lr 0.0005 --target morph_classes --val-split balanced --n-layers 1 --d-model 64 --n-heads 2 --dropout 0.3 --ablation b2_patchstats
+scratch-DINOv2,scratch_dinov2,t4,afting,0,python scripts/train_temporal_allwindow.py --backbone scratch_dinov2 --seed 0 --epochs 10 --batch-size 64 --lr 0.0005 --target morph_classes --val-split balanced --n-layers 1 --d-model 64 --n-heads 2 --dropout 0.3 --ablation b2_patchstats
+scratch-DINOv2,scratch_dinov2,t4,afting,1,python scripts/train_temporal_allwindow.py --backbone scratch_dinov2 --seed 1 --epochs 10 --batch-size 64 --lr 0.0005 --target morph_classes --val-split balanced --n-layers 1 --d-model 64 --n-heads 2 --dropout 0.3 --ablation b2_patchstats
+scratch-DINOv2,scratch_dinov2,t4,afting,2,python scripts/train_temporal_allwindow.py --backbone scratch_dinov2 --seed 2 --epochs 10 --batch-size 64 --lr 0.0005 --target morph_classes --val-split balanced --n-layers 1 --d-model 64 --n-heads 2 --dropout 0.3 --ablation b2_patchstats
+scratch-DINOv3,scratch_dinov3,t4,afting,0,python scripts/train_temporal_allwindow.py --backbone scratch_dinov3 --seed 0 --epochs 10 --batch-size 64 --lr 0.0005 --target morph_classes --val-split balanced --n-layers 1 --d-model 64 --n-heads 2 --dropout 0.3 --ablation b2_patchstats
+scratch-DINOv3,scratch_dinov3,t4,afting,1,python scripts/train_temporal_allwindow.py --backbone scratch_dinov3 --seed 1 --epochs 10 --batch-size 64 --lr 0.0005 --target morph_classes --val-split balanced --n-layers 1 --d-model 64 --n-heads 2 --dropout 0.3 --ablation b2_patchstats
+scratch-DINOv3,scratch_dinov3,t4,afting,2,python scripts/train_temporal_allwindow.py --backbone scratch_dinov3 --seed 2 --epochs 10 --batch-size 64 --lr 0.0005 --target morph_classes --val-split balanced --n-layers 1 --d-model 64 --n-heads 2 --dropout 0.3 --ablation b2_patchstats

@@ -1,0 +1,12 @@
+name: virchow
+category: B
+source: paige-ai/Virchow2
+model_name: virchow_vit_huge
+architecture: vit_h14
+embed_dim: 1280
+patch_size: 14
+image_size: 224
+pretrained: true
+weights_url: null
+hf_repo: paige-ai/Virchow2
+note: "ViT-H/14 — large-scale. May require gated access"

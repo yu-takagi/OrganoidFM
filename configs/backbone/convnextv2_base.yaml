@@ -1,0 +1,9 @@
+name: convnextv2_base
+category: A
+source: timm
+model_name: convnextv2_base.fcmae_ft_in22k_in1k
+architecture: convnextv2_base
+embed_dim: 1024
+patch_size: 32
+image_size: 224
+pretrained: true

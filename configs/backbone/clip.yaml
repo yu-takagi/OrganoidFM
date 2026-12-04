@@ -1,0 +1,10 @@
+name: clip
+category: A
+source: openai/clip
+model_name: ViT-B/16
+architecture: vit_b16
+embed_dim: 512
+patch_size: 16
+image_size: 224
+pretrained: true
+weights_url: null

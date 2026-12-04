@@ -1,0 +1,13 @@
+name: orgfm_d3_lr2e-4_t10_p128_bs512_sqrt_ep25
+category: C
+source: custom
+model_name: dinov3_vitb16
+architecture: vit_b16
+embed_dim: 768
+patch_size: 16
+image_size: 518
+pretrained: true
+weights_url: pretrain/out/orgfm/d3_lr2e-4_t10_p128_bs512_sqrt/adapter_d3_lr2e-4_t10_p128_bs512_sqrt_ep25.pth
+base_model: dinov3
+pretrain_data: all_organoid
+adapter_bottleneck: 2

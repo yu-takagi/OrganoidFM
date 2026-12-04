@@ -1,0 +1,12 @@
+name: biomedclip
+category: D
+source: microsoft/BiomedCLIP
+model_name: BiomedCLIP-PubMedBERT_256-vit_base_patch16_224
+architecture: vit_b16
+embed_dim: 512
+patch_size: 16
+image_size: 224
+pretrained: true
+weights_url: null
+hf_repo: microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224
+note: "ViT-B/16 — the only Category D model that allows an architecture-controlled comparison"

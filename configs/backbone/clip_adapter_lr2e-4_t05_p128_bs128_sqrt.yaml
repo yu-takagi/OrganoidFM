@@ -1,0 +1,9 @@
+name: clip_adapter_lr2e-4_t05_p128_bs128_sqrt
+category: A
+source: custom
+architecture: vit_b16
+embed_dim: 512
+patch_size: 16
+image_size: 224
+adapter_bottleneck: 2
+weights_url: pretrain/out/clip_adapter/backbones/clip_adapter_lr2e-4_t05_p128_bs128_sqrt.pth

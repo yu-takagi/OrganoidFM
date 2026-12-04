@@ -1,0 +1,10 @@
+name: cellpose
+category: D
+source: mouseland/cellpose-sam
+model_name: cpsam
+architecture: sam_vit_l
+embed_dim: 1024
+patch_size: 8
+image_size: 256
+pretrained: true
+weights_url: null

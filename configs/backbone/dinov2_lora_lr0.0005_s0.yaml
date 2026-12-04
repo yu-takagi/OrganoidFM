@@ -1,0 +1,12 @@
+name: dinov2_lora_lr0.0005_s0
+category: C
+source: custom
+model_name: dinov2_vitb14
+architecture: vit_b14
+embed_dim: 768
+patch_size: 14
+image_size: 518
+pretrained: true
+base_model: dinov2
+adapter_bottleneck: 0
+weights_url: pretrain/out/lora_fullft/backbones/lora_lr0.0005_s0.pth

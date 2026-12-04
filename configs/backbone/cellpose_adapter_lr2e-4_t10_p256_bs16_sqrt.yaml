@@ -1,0 +1,9 @@
+name: cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt
+category: D
+source: custom
+architecture: sam_vit_l
+embed_dim: 1024
+patch_size: 8
+image_size: 256
+adapter_bottleneck: 2
+weights_url: pretrain/out/cellpose_adapter/backbones/cellpose_adapter_lr2e-4_t10_p256_bs16_sqrt.pth

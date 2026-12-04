@@ -1,0 +1,10 @@
+name: dinov3
+category: A
+source: facebookresearch/dinov3
+model_name: dinov3_vitb16
+architecture: vit_b16
+embed_dim: 768
+patch_size: 16
+image_size: 518
+pretrained: true
+weights_url: pretrained/dinov3_vitb16_pretrain_lvd1689m.pth

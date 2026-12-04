@@ -1,0 +1,10 @@
+name: mae
+category: A
+source: facebookresearch/mae
+model_name: mae_vit_base_patch16
+architecture: vit_b16
+embed_dim: 768
+patch_size: 16
+image_size: 224
+pretrained: true
+weights_url: https://dl.fbaipublicfiles.com/mae/pretrain/mae_pretrain_vit_base.pth
