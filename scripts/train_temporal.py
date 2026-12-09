@@ -41,12 +41,12 @@ BACKBONE_CONFIGS = {
         patch_size=16,
     ),
     "biomedclip": dict(
-        model_name="vit_base_patch16_clip_224.openai",
-        pretrained=False,
+        model_name="hf-hub:microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+        pretrained=True,
         img_size=224,
         embed_dim=768,
         patch_size=16,
-        checkpoint_path="weights/biomedclip_vit_b16.pth",
+        biomedclip=True,
     ),
     "virchow": dict(
         model_name="hf_hub:paige-ai/Virchow2",
@@ -292,10 +292,11 @@ def build_backbone(bb_cfg: dict, device: torch.device) -> nn.Module:
         model = torch.hub.load("facebookresearch/dinov3", bb_cfg["model_name"], pretrained=False)
 
         dinov3_base = Path("pretrained/dinov3_vitb16_pretrain_lvd1689m.pth")
-        if dinov3_base.exists():
-            base_sd = torch.load(dinov3_base, map_location="cpu", weights_only=True)
-            model.load_state_dict(base_sd, strict=False)
-            logger.info(f"Loaded DINOv3 base weights from {dinov3_base}")
+        if not dinov3_base.exists():
+            raise FileNotFoundError(f"DINOv3 base weights not found at {dinov3_base} (see README)")
+        base_sd = torch.load(dinov3_base, map_location="cpu", weights_only=True)
+        model.load_state_dict(base_sd, strict=False)
+        logger.info(f"Loaded DINOv3 base weights from {dinov3_base}")
 
         bottleneck = bb_cfg.get("adapter_bottleneck", 2)
         embed_dim = bb_cfg["embed_dim"]
@@ -390,6 +391,11 @@ def build_backbone(bb_cfg: dict, device: torch.device) -> nn.Module:
             num_classes=0,
         )
         logger.info(f"Loaded timm CNN: {bb_cfg['model_name']}")
+    elif bb_cfg.get("biomedclip"):
+        import open_clip
+        clip_model, _, _ = open_clip.create_model_and_transforms(bb_cfg["model_name"])
+        model = clip_model.visual.trunk
+        logger.info(f"Loaded BiomedCLIP vision trunk: {bb_cfg['model_name']}")
     else:
         model = timm.create_model(
             bb_cfg["model_name"],
@@ -397,18 +403,6 @@ def build_backbone(bb_cfg: dict, device: torch.device) -> nn.Module:
             img_size=bb_cfg["img_size"],
             num_classes=0,
         )
-
-        checkpoint_path = bb_cfg.get("checkpoint_path")
-        if checkpoint_path and Path(checkpoint_path).exists():
-            state = torch.load(checkpoint_path, map_location="cpu", weights_only=True)
-            if "state_dict" in state:
-                state = state["state_dict"]
-            cleaned = {
-                k.replace("visual.trunk.", "").replace("module.", ""): v
-                for k, v in state.items()
-            }
-            missing, _ = model.load_state_dict(cleaned, strict=False)
-            logger.info(f"Loaded checkpoint: {checkpoint_path}, missing={len(missing)}")
 
     model = model.to(device)
     model.eval()

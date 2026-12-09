@@ -172,12 +172,11 @@ def _load_dinov3(cfg: DictConfig) -> BackboneWrapper:
         "facebookresearch/dinov3", cfg.model_name,
         pretrained=False,
     )
-    if weights_path and Path(weights_path).exists():
-        state_dict = torch.load(weights_path, map_location="cpu")
-        model.load_state_dict(state_dict)
-        logger.info(f"Loaded DINOv3 weights from {weights_path}")
-    else:
-        logger.warning(f"DINOv3 weights not found at {weights_path}, using random init")
+    if not weights_path or not Path(weights_path).exists():
+        raise FileNotFoundError(f"DINOv3 weights not found at {weights_path} (see README)")
+    state_dict = torch.load(weights_path, map_location="cpu")
+    model.load_state_dict(state_dict)
+    logger.info(f"Loaded DINOv3 weights from {weights_path}")
     info = BackboneInfo(
         name="dinov3",
         category="A",
@@ -225,11 +224,12 @@ def _load_mae_adapter(cfg: DictConfig) -> BackboneWrapper:
         logger.info(f"Injected adapters (MAE): bottleneck={adapter_bottleneck}, "
                     f"{len(model.blocks) * 2} adapters")
 
-    if cfg.weights_url and Path(cfg.weights_url).exists():
-        state_dict = torch.load(cfg.weights_url, map_location="cpu")
-        missing, unexpected = model.load_state_dict(state_dict, strict=False)
-        logger.info(f"Loaded MAE-adapter weights from {cfg.weights_url} "
-                    f"(missing={len(missing)}, unexpected={len(unexpected)})")
+    if not cfg.weights_url or not Path(cfg.weights_url).exists():
+        raise FileNotFoundError(f"MAE-adapter weights not found at {cfg.weights_url} (see README)")
+    state_dict = torch.load(cfg.weights_url, map_location="cpu")
+    missing, unexpected = model.load_state_dict(state_dict, strict=False)
+    logger.info(f"Loaded MAE-adapter weights from {cfg.weights_url} "
+                f"(missing={len(missing)}, unexpected={len(unexpected)})")
 
     info = BackboneInfo(
         name=cfg.name, category="A",
@@ -288,11 +288,12 @@ def _load_clip_adapter(cfg: DictConfig) -> BackboneWrapper:
         logger.info(f"Injected adapters (CLIP): bottleneck={adapter_bottleneck}, "
                     f"{len(visual.transformer.resblocks) * 2} adapters")
 
-    if cfg.weights_url and Path(cfg.weights_url).exists():
-        state_dict = torch.load(cfg.weights_url, map_location="cpu")
-        missing, unexpected = visual.load_state_dict(state_dict, strict=False)
-        logger.info(f"Loaded CLIP-adapter weights from {cfg.weights_url} "
-                    f"(missing={len(missing)}, unexpected={len(unexpected)})")
+    if not cfg.weights_url or not Path(cfg.weights_url).exists():
+        raise FileNotFoundError(f"CLIP-adapter weights not found at {cfg.weights_url} (see README)")
+    state_dict = torch.load(cfg.weights_url, map_location="cpu")
+    missing, unexpected = visual.load_state_dict(state_dict, strict=False)
+    logger.info(f"Loaded CLIP-adapter weights from {cfg.weights_url} "
+                f"(missing={len(missing)}, unexpected={len(unexpected)})")
 
     def _forward_features_patch(self, x):
         x = self._embeds(x)
@@ -408,10 +409,11 @@ def _load_organoid_fm(cfg: DictConfig) -> BackboneWrapper:
                 pretrained=False,
             )
         dinov3_base = Path("pretrained/dinov3_vitb16_pretrain_lvd1689m.pth")
-        if dinov3_base.exists():
-            base_sd = torch.load(dinov3_base, map_location="cpu")
-            model.load_state_dict(base_sd, strict=False)
-            logger.info(f"Loaded DINOv3 base weights from {dinov3_base}")
+        if not dinov3_base.exists():
+            raise FileNotFoundError(f"DINOv3 base weights not found at {dinov3_base} (see README)")
+        base_sd = torch.load(dinov3_base, map_location="cpu")
+        model.load_state_dict(base_sd, strict=False)
+        logger.info(f"Loaded DINOv3 base weights from {dinov3_base}")
     else:
         model = torch.hub.load("facebookresearch/dinov2", "dinov2_vitb14")
 
@@ -454,15 +456,11 @@ def _load_organoid_fm(cfg: DictConfig) -> BackboneWrapper:
         logger.info(f"Injected adapters ({base_model}): bottleneck={adapter_bottleneck}, "
                      f"{len(model.blocks) * 2} adapters")
 
-    if cfg.weights_url and Path(cfg.weights_url).exists():
-        state_dict = torch.load(cfg.weights_url, map_location="cpu")
-        model.load_state_dict(state_dict, strict=False)
-        logger.info(f"Loaded Organoid-FM weights from {cfg.weights_url}")
-    else:
-        logger.warning(
-            "Organoid-FM weights not found. Using base model. "
-            "Run pretrain/train_organoid_fm.py to create."
-        )
+    if not cfg.weights_url or not Path(cfg.weights_url).exists():
+        raise FileNotFoundError(f"Adapted backbone weights not found at {cfg.weights_url} (see README)")
+    state_dict = torch.load(cfg.weights_url, map_location="cpu")
+    model.load_state_dict(state_dict, strict=False)
+    logger.info(f"Loaded Organoid-FM weights from {cfg.weights_url}")
 
     info = BackboneInfo(
         name=cfg.name, category="C",
@@ -546,11 +544,12 @@ def _load_cellpose_adapter(cfg: DictConfig) -> BackboneWrapper:
         logger.info(f"Injected adapters (CellPose-SAM): bottleneck={adapter_bottleneck}, "
                     f"{len(model.encoder.blocks) * 2} adapters")
 
-    if cfg.weights_url and Path(cfg.weights_url).exists():
-        state_dict = torch.load(cfg.weights_url, map_location="cpu")
-        missing, unexpected = model.load_state_dict(state_dict, strict=False)
-        logger.info(f"Loaded CellPose-SAM-adapter weights from {cfg.weights_url} "
-                    f"(missing={len(missing)}, unexpected={len(unexpected)})")
+    if not cfg.weights_url or not Path(cfg.weights_url).exists():
+        raise FileNotFoundError(f"CellPose-SAM-adapter weights not found at {cfg.weights_url} (see README)")
+    state_dict = torch.load(cfg.weights_url, map_location="cpu")
+    missing, unexpected = model.load_state_dict(state_dict, strict=False)
+    logger.info(f"Loaded CellPose-SAM-adapter weights from {cfg.weights_url} "
+                f"(missing={len(missing)}, unexpected={len(unexpected)})")
 
     info = BackboneInfo(
         name=cfg.name, category="D",

@@ -1,6 +1,6 @@
 # OrganoidFM
 
-Code, data splits and results for **Adapting Vision Transformers to Organoid Imaging** (NeurIPS 2026).
+Code and data splits for **Adapting Vision Transformers to Organoid Imaging** (NeurIPS 2026).
 
 - **OrgBench**: an evaluation suite for organoid-image representations. Four task families
   (T1 detection/counting, T2 instance and semantic segmentation, T3 phenotype classification,
@@ -23,7 +23,7 @@ Split files, pre-training pool list and results: [takagi-lab/orgbench](https://h
 | `scripts/` | T4 training (`train_temporal_allwindow.py`), tiling of multiorg and organoidnetdata, and the crosscoder analysis (`interp_sae/`) |
 | `configs/backbone/` | One YAML per backbone configuration used in the paper |
 | `pretrain/` | Continual pre-training (adapter, LoRA, full fine-tuning), weight export, and the pre-training pool builder |
-| `results/` | Seed-level scores behind the paper's numbers and the command of every run (see below) |
+| `results/` | The command of every run, and the weights with their SHA-256 and pre-training commands (see below) |
 | `data/processed/<dataset>/splits/` | Train/val/test split files used in the paper |
 
 ## Installation
@@ -211,10 +211,10 @@ command line), `configs/orgfm_d3.yaml`, `configs/mae_adapter.yaml`, `configs/cli
 
 ## Results
 
-`results/` holds the scores behind the paper's numbers:
+The seed-level scores (`results_long.csv`) and the normalized ranking of the 19 configurations
+(`normalized_aggregate.csv`) are in [takagi-lab/orgbench](https://huggingface.co/datasets/takagi-lab/orgbench).
+`results/` here holds:
 
-- `results_long.csv`: one row per (configuration, cell, seed, metric)
-- `normalized_aggregate.csv`: the normalized ranking of the 19 configurations
 - `manifest_runs.csv`: the command of every run
 - `backbones.csv`: the weights, their SHA-256, and the pre-training and export commands of every adapted configuration
 

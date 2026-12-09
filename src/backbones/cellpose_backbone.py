@@ -256,8 +256,7 @@ class CellposeSAMEncoder(nn.Module):
     def _load_pretrained(self):
         weights_path = Path.home() / ".cellpose" / "models" / "cpsam"
         if not weights_path.exists():
-            logger.warning(f"CPSam weights not found at {weights_path}, using random init")
-            return
+            raise FileNotFoundError(f"CPSam weights not found at {weights_path} (see README)")
         state_dict = torch.load(str(weights_path), map_location="cpu", weights_only=True)
         if any(k.startswith("module.") for k in state_dict):
             state_dict = {k.replace("module.", ""): v for k, v in state_dict.items()}
